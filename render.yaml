@@ -1,0 +1,22 @@
+services:
+  - type: cron
+    name: lartdevivre-publisher
+    runtime: docker
+    plan: 0.5c-512mb
+    region: frankfurt
+    branch: main
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    # 22:30 MSK plus hourly retries through 06:30 MSK for the same issue.
+    schedule: '30 0-3,19-23 * * *'
+    autoDeployTrigger: commit
+    buildFilter:
+      paths:
+        - Dockerfile
+        - .dockerignore
+        - render.yaml
+        - cloud/publish.py
+        - cloud/modern.py
+        - cloud/render_job.py
+        - cloud/queue/**
+    # Set production env vars in the dashboard only after the cutover checks.

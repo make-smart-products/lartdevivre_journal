@@ -1,0 +1,8 @@
+**
+!Dockerfile
+!cloud/
+!cloud/publish.py
+!cloud/modern.py
+!cloud/render_job.py
+!cloud/queue/
+!cloud/queue/*.json
