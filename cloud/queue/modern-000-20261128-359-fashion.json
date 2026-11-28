@@ -1,0 +1,48 @@
+{
+  "provider": "modern-editorial",
+  "kind": "article",
+  "object_id": -2300000359,
+  "rubric": "fashion",
+  "topic": "Хайди Клум: драпировка как у статуи",
+  "caption": "👗 Современная мода\nХайди Клум: драпировка как у статуи\n\nНа балу Met Gala 4 мая 2026 года складки в образе Хайди Клум выглядели так, словно их высекли из камня. Институт костюма Метрополитен-музея связал этот образ с античной драпировкой. За эффект отвечал гримёр Майк Марино, который использовал мягкий вспененный латекс. Снимок с бала показывает, как материал превращает пластичную форму в подобие скульптуры.\n\nИсточник: Метрополитен-музей\nФото: SWinxy, кадрирование Wracking · CC BY 4.0",
+  "caption_entities": [
+    {
+      "type": "text_link",
+      "offset": 448,
+      "length": 29,
+      "url": "https://commons.wikimedia.org/wiki/File:Guests_at_the_2026_Met_Gala_073_(Heidi_Klum).jpg"
+    },
+    {
+      "type": "text_link",
+      "offset": 480,
+      "length": 9,
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "images": [
+    "https://upload.wikimedia.org/wikipedia/commons/3/30/Guests_at_the_2026_Met_Gala_073_%28Heidi_Klum%29.jpg"
+  ],
+  "licensed_images": [
+    {
+      "title": "Guests_at_the_2026_Met_Gala_073_(Heidi_Klum).jpg",
+      "artist": "SWinxy, кадрирование Wracking",
+      "license": "CC BY 4.0",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/30/Guests_at_the_2026_Met_Gala_073_%28Heidi_Klum%29.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Guests_at_the_2026_Met_Gala_073_(Heidi_Klum).jpg",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "width": 821,
+      "height": 841
+    }
+  ],
+  "source_url": "https://www.metmuseum.org/perspectives/costume-art-corset-drapery-body",
+  "source_name": "Метрополитен-музей",
+  "modern_year": 2026,
+  "editorial_reviewed": true,
+  "source_verified_at": "2026-11-28T12:00:00+00:00",
+  "photo_verified_at": "2026-11-28T12:00:00+00:00",
+  "creator": "mike-marino",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/3/30/Guests_at_the_2026_Met_Gala_073_%28Heidi_Klum%29.jpg",
+  "work_key": "mike-marino|f-heidi-klum-met-gala-2026",
+  "subject": "f-heidi-klum-met-gala-2026",
+  "visual_family": "f-heidi-klum-met-gala-2026"
+}

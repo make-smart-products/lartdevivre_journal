@@ -1,0 +1,48 @@
+{
+  "provider": "modern-editorial",
+  "kind": "article",
+  "object_id": -2300000351,
+  "rubric": "architecture",
+  "topic": "Роттердамский рынок под жилой аркой",
+  "caption": "🏛 Современная архитектура\nРоттердамский рынок под жилой аркой\n\nБольшая арка роттердамского Markthal состоит из 228 квартир. Под ними работает крытый рынок, а часть окон выходит прямо в торговый зал. Архитекторы предусмотрели тройное остекление этих окон, чтобы в квартиры не проникали шум и запахи. Рынок здесь стал частью жилого дома.\n\nИсточник: MVRDV\nФото: Zanderxo · CC BY-SA 4.0",
+  "caption_entities": [
+    {
+      "type": "text_link",
+      "offset": 360,
+      "length": 8,
+      "url": "https://commons.wikimedia.org/wiki/File:Rotterdam_Markthal_Exterior_Facade.jpg"
+    },
+    {
+      "type": "text_link",
+      "offset": 371,
+      "length": 12,
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  ],
+  "images": [
+    "https://upload.wikimedia.org/wikipedia/commons/2/2a/Rotterdam_Markthal_Exterior_Facade.jpg"
+  ],
+  "licensed_images": [
+    {
+      "title": "Rotterdam_Markthal_Exterior_Facade.jpg",
+      "artist": "Zanderxo",
+      "license": "CC BY-SA 4.0",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Rotterdam_Markthal_Exterior_Facade.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rotterdam_Markthal_Exterior_Facade.jpg",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "width": 2048,
+      "height": 1367
+    }
+  ],
+  "source_url": "https://www.mvrdv.com/news/248/markthal-rotterdam-opens-today",
+  "source_name": "MVRDV",
+  "modern_year": 2014,
+  "editorial_reviewed": true,
+  "source_verified_at": "2026-11-28T12:00:00+00:00",
+  "photo_verified_at": "2026-11-28T12:00:00+00:00",
+  "creator": "mvrdv",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Rotterdam_Markthal_Exterior_Facade.jpg",
+  "work_key": "mvrdv|a-markthal",
+  "subject": "a-markthal",
+  "visual_family": "a-markthal"
+}

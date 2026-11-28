@@ -1,0 +1,36 @@
+{
+  "provider": "modern-editorial",
+  "kind": "article",
+  "object_id": -2300000361,
+  "rubric": "painting",
+  "topic": "Тёрнер: последний рейс «Темерера»",
+  "caption": "🖼 Известные картины\nТёрнер: последний рейс «Темерера»\n\nСветлый корабль на картине Тёрнера ведёт по Темзе маленький колёсный паровой буксир. Это последний путь „Темерера“: корабль тянут к причалу, где его разберут. Тёмный силуэт буксира первым притягивает взгляд. Следом из вечерней дымки проступает старый корабль, словно он ещё держится на воде сам.\n\nИсточник: Национальная галерея, Лондон\nРепродукция: Джозеф Мэллорд Уильям Тёрнер · Public domain",
+  "caption_entities": [],
+  "images": [
+    "https://upload.wikimedia.org/wikipedia/commons/b/bc/Turner_-_The_Fighting_Temeraire.jpg"
+  ],
+  "licensed_images": [
+    {
+      "title": "Turner_-_The_Fighting_Temeraire.jpg",
+      "artist": "Джозеф Мэллорд Уильям Тёрнер",
+      "license": "Public domain",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Turner_-_The_Fighting_Temeraire.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Turner_-_The_Fighting_Temeraire.jpg",
+      "width": 5684,
+      "height": 4226
+    }
+  ],
+  "source_url": "https://www.nationalgallery.org.uk/paintings/joseph-mallord-william-turner-the-fighting-temeraire/",
+  "source_name": "Национальная галерея, Лондон",
+  "modern_year": 1839,
+  "editorial_reviewed": true,
+  "source_verified_at": "2026-11-28T12:00:00+00:00",
+  "photo_verified_at": "2026-11-28T12:00:00+00:00",
+  "creator": "joseph-mallord-william-turner",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Turner_-_The_Fighting_Temeraire.jpg",
+  "work_key": "joseph-mallord-william-turner|p-the-fighting-temeraire",
+  "subject": "p-the-fighting-temeraire",
+  "visual_family": "p-the-fighting-temeraire",
+  "famous_work_verified": true,
+  "artwork_public_domain_verified": true
+}

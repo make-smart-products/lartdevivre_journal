@@ -1,0 +1,48 @@
+{
+  "provider": "modern-editorial",
+  "kind": "article",
+  "object_id": -2300000357,
+  "rubric": "fashion",
+  "topic": "Brunello Cucinelli: показ в формате презентации",
+  "caption": "👗 Современная мода\nBrunello Cucinelli: показ в формате презентации\n\n19 июня 2026 года Brunello Cucinelli представил в Милане мужскую коллекцию весна–лето 2027. В официальной программе это была презентация на Виале Монтелло, 16. На таких мероприятиях зритель может задержаться у одного образа и рассмотреть пропорции или сочетание слоёв. На снимке — презентация в Милане.\n\nИсточник: Camera Nazionale della Moda Italiana\nФото: Provo rossi · CC BY 4.0",
+  "caption_entities": [
+    {
+      "type": "text_link",
+      "offset": 426,
+      "length": 11,
+      "url": "https://commons.wikimedia.org/wiki/File:Brunello_Cucinelli_Men%E2%80%99s_SS_2027_at_Milan_Fashion_Week.png"
+    },
+    {
+      "type": "text_link",
+      "offset": 440,
+      "length": 9,
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "images": [
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Brunello_Cucinelli_Men%E2%80%99s_SS_2027_at_Milan_Fashion_Week.png/960px-Brunello_Cucinelli_Men%E2%80%99s_SS_2027_at_Milan_Fashion_Week.png"
+  ],
+  "licensed_images": [
+    {
+      "title": "Brunello_Cucinelli_Men%E2%80%99s_SS_2027_at_Milan_Fashion_Week.png",
+      "artist": "Provo rossi",
+      "license": "CC BY 4.0",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Brunello_Cucinelli_Men%E2%80%99s_SS_2027_at_Milan_Fashion_Week.png/960px-Brunello_Cucinelli_Men%E2%80%99s_SS_2027_at_Milan_Fashion_Week.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Brunello_Cucinelli_Men%E2%80%99s_SS_2027_at_Milan_Fashion_Week.png",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "width": 960,
+      "height": 480
+    }
+  ],
+  "source_url": "https://www.cameramoda.it/en/milano-moda-uomo/calendar/#",
+  "source_name": "Camera Nazionale della Moda Italiana",
+  "modern_year": 2027,
+  "editorial_reviewed": true,
+  "source_verified_at": "2026-11-28T12:00:00+00:00",
+  "photo_verified_at": "2026-11-28T12:00:00+00:00",
+  "creator": "brunello-cucinelli",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Brunello_Cucinelli_Men%E2%80%99s_SS_2027_at_Milan_Fashion_Week.png/960px-Brunello_Cucinelli_Men%E2%80%99s_SS_2027_at_Milan_Fashion_Week.png",
+  "work_key": "brunello-cucinelli|f-brunello-cucinelli-ss27",
+  "subject": "f-brunello-cucinelli-ss27",
+  "visual_family": "f-brunello-cucinelli-ss27"
+}

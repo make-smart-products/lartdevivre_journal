@@ -1,0 +1,36 @@
+{
+  "provider": "modern-editorial",
+  "kind": "article",
+  "object_id": -2300000363,
+  "rubric": "painting",
+  "topic": "Рембрандт: два пятна света в «Ночном дозоре»",
+  "caption": "🖼 Известные картины\nРембрандт: два пятна света в «Ночном дозоре»\n\nВ „Ночном дозоре“ Рембрандт направляет взгляд светом. Рука капитана выделяется посреди толпы, а чуть дальше освещена девочка. Рейксмюсеум называет её талисманом роты. Эти два светлых пятна помогают увидеть, как художник выстраивает движение в большом групповом портрете.\n\nИсточник: Рейксмюсеум\nРепродукция: Рембрандт · Public domain",
+  "caption_entities": [],
+  "images": [
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/The_Nightwatch_by_Rembrandt_-_Rijksmuseum.jpg/1280px-The_Nightwatch_by_Rembrandt_-_Rijksmuseum.jpg"
+  ],
+  "licensed_images": [
+    {
+      "title": "The_Nightwatch_by_Rembrandt_-_Rijksmuseum.jpg",
+      "artist": "Рембрандт",
+      "license": "Public domain",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/The_Nightwatch_by_Rembrandt_-_Rijksmuseum.jpg/1280px-The_Nightwatch_by_Rembrandt_-_Rijksmuseum.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Nightwatch_by_Rembrandt_-_Rijksmuseum.jpg",
+      "width": 1280,
+      "height": 1041
+    }
+  ],
+  "source_url": "https://www.rijksmuseum.nl/en/collection/object/The-Night-Watch-Militia-Company-of-District-II-under-the-Command-of-Captain-Frans-Banninck-Cocq--3137deb45cd7765f9a76084a16c99544",
+  "source_name": "Рейксмюсеум",
+  "modern_year": 1642,
+  "editorial_reviewed": true,
+  "source_verified_at": "2026-11-28T12:00:00+00:00",
+  "photo_verified_at": "2026-11-28T12:00:00+00:00",
+  "creator": "rembrandt",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/The_Nightwatch_by_Rembrandt_-_Rijksmuseum.jpg/1280px-The_Nightwatch_by_Rembrandt_-_Rijksmuseum.jpg",
+  "work_key": "rembrandt|p-the-night-watch",
+  "subject": "p-the-night-watch",
+  "visual_family": "p-the-night-watch",
+  "famous_work_verified": true,
+  "artwork_public_domain_verified": true
+}
