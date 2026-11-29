@@ -329,51 +329,11 @@
     -2300000336,
     -2300000353,
     -2300000357,
-    -2300000349
+    -2300000349,
+    -2300000361
   ],
-  "last_published_at": "2026-11-29T00:47:44.651887+00:00",
-  "pending": {
-    "object_id": -2300000361,
-    "attempted_at": "2026-11-29T00:47:46.877247+00:00",
-    "post": {
-      "provider": "modern-editorial",
-      "kind": "article",
-      "object_id": -2300000361,
-      "rubric": "painting",
-      "topic": "Тёрнер: последний рейс «Темерера»",
-      "caption": "🖼 Известные картины\nТёрнер: последний рейс «Темерера»\n\nСветлый корабль на картине Тёрнера ведёт по Темзе маленький колёсный паровой буксир. Это последний путь „Темерера“: корабль тянут к причалу, где его разберут. Тёмный силуэт буксира первым притягивает взгляд. Следом из вечерней дымки проступает старый корабль, словно он ещё держится на воде сам.\n\nИсточник: Национальная галерея, Лондон\nРепродукция: Джозеф Мэллорд Уильям Тёрнер · Public domain",
-      "caption_entities": [],
-      "images": [
-        "https://upload.wikimedia.org/wikipedia/commons/b/bc/Turner_-_The_Fighting_Temeraire.jpg"
-      ],
-      "licensed_images": [
-        {
-          "title": "Turner_-_The_Fighting_Temeraire.jpg",
-          "artist": "Джозеф Мэллорд Уильям Тёрнер",
-          "license": "Public domain",
-          "image": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Turner_-_The_Fighting_Temeraire.jpg",
-          "source_url": "https://commons.wikimedia.org/wiki/File:Turner_-_The_Fighting_Temeraire.jpg",
-          "width": 5684,
-          "height": 4226
-        }
-      ],
-      "source_url": "https://www.nationalgallery.org.uk/paintings/joseph-mallord-william-turner-the-fighting-temeraire/",
-      "source_name": "Национальная галерея, Лондон",
-      "modern_year": 1839,
-      "editorial_reviewed": true,
-      "source_verified_at": "2026-11-28T12:00:00+00:00",
-      "photo_verified_at": "2026-11-28T12:00:00+00:00",
-      "creator": "joseph-mallord-william-turner",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Turner_-_The_Fighting_Temeraire.jpg",
-      "work_key": "joseph-mallord-william-turner|p-the-fighting-temeraire",
-      "subject": "p-the-fighting-temeraire",
-      "visual_family": "p-the-fighting-temeraire",
-      "famous_work_verified": true,
-      "artwork_public_domain_verified": true
-    },
-    "batch_date": "2026-11-28",
-    "sha256": "23f8aa286e5f80e40a85dd6fcb1e896b405c80c485d1b9470b8b01abb2312379"
-  },
+  "last_published_at": "2026-11-29T00:47:48.903815+00:00",
+  "pending": null,
   "publications": [
     {
       "object_id": 436528,
@@ -3794,9 +3754,20 @@
       "rubric": "architecture",
       "subject": "a-the-shard",
       "batch_date": "2026-11-28"
+    },
+    {
+      "object_id": -2300000361,
+      "message_ids": [
+        524
+      ],
+      "source_url": "https://www.nationalgallery.org.uk/paintings/joseph-mallord-william-turner-the-fighting-temeraire/",
+      "published_at": "2026-11-29T00:47:48.903815+00:00",
+      "rubric": "painting",
+      "subject": "p-the-fighting-temeraire",
+      "batch_date": "2026-11-28"
     }
   ],
-  "next_rubric_index": 2,
+  "next_rubric_index": 3,
   "daily_batches": {
     "2026-11-02": {
       "completed": 15,
@@ -3835,7 +3806,7 @@
       "target": 15
     },
     "2026-11-28": {
-      "completed": 3,
+      "completed": 4,
       "target": 15
     }
   },
@@ -5557,15 +5528,6 @@
   },
   "recent_content": [
     {
-      "creator": "anonymous, 19th century",
-      "visual_family": "",
-      "image": "https://images.metmuseum.org/CRDImages/dp/web-large/DP805107.jpg",
-      "work_key": "anonymous, 19th century|grand canal, venice",
-      "rubric": "travel",
-      "subject": "Venice",
-      "angle": 0
-    },
-    {
       "creator": "симона ли",
       "visual_family": "contemporary-women",
       "image": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Simone_Leigh_2_%28cropped%29.jpg",
@@ -6367,6 +6329,14 @@
       "work_key": "rpbw|a-the-shard",
       "rubric": "architecture",
       "subject": "a-the-shard"
+    },
+    {
+      "creator": "joseph-mallord-william-turner",
+      "visual_family": "p-the-fighting-temeraire",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Turner_-_The_Fighting_Temeraire.jpg",
+      "work_key": "joseph-mallord-william-turner|p-the-fighting-temeraire",
+      "rubric": "painting",
+      "subject": "p-the-fighting-temeraire"
     }
   ],
   "editorial_policy_version": "2026-11-08-four-rubrics",
