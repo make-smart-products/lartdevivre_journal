@@ -326,65 +326,11 @@
     -2300000311,
     -2300000347,
     -2300000323,
-    -2300000336
+    -2300000336,
+    -2300000353
   ],
-  "last_published_at": "2026-11-23T00:26:32.679582+00:00",
-  "pending": {
-    "object_id": -2300000353,
-    "attempted_at": "2026-11-29T00:47:33.743047+00:00",
-    "post": {
-      "provider": "modern-editorial",
-      "kind": "article",
-      "object_id": -2300000353,
-      "rubric": "celebrities",
-      "topic": "Джесси Бакли: от второго плана к главной роли",
-      "caption": "✨ Модели, актрисы и знаменитости\nДжесси Бакли: от второго плана к главной роли\n\nВ 2022 году Джесси Бакли номинировали на „Оскар“ за роль второго плана в „Незнакомой дочери“. Через четыре года она получила награду за главную роль в „Хамнете“. Если смотреть эти работы подряд, интересно проследить, как в одном фильме актриса появляется в истории другого персонажа, а в другом ведёт её сама.\n\nИсточник: Академия кинематографических искусств и наук\nФото: Raph_PH · CC BY 4.0",
-      "caption_entities": [
-        {
-          "type": "text_link",
-          "offset": 452,
-          "length": 7,
-          "url": "https://commons.wikimedia.org/wiki/File:Jessie_Buckley.jpg"
-        },
-        {
-          "type": "text_link",
-          "offset": 462,
-          "length": 9,
-          "url": "https://creativecommons.org/licenses/by/4.0/"
-        }
-      ],
-      "images": [
-        "https://upload.wikimedia.org/wikipedia/commons/4/4f/Jessie_Buckley.jpg"
-      ],
-      "licensed_images": [
-        {
-          "title": "Jessie_Buckley.jpg",
-          "artist": "Raph_PH",
-          "license": "CC BY 4.0",
-          "image": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Jessie_Buckley.jpg",
-          "source_url": "https://commons.wikimedia.org/wiki/File:Jessie_Buckley.jpg",
-          "license_url": "https://creativecommons.org/licenses/by/4.0/",
-          "image_role": "portrait",
-          "width": 1394,
-          "height": 1787
-        }
-      ],
-      "source_url": "https://www.oscars.org/oscars/ceremonies/2026",
-      "source_name": "Академия кинематографических искусств и наук",
-      "modern_year": 2026,
-      "editorial_reviewed": true,
-      "source_verified_at": "2026-11-28T12:00:00+00:00",
-      "photo_verified_at": "2026-11-28T12:00:00+00:00",
-      "creator": "jessie-buckley",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Jessie_Buckley.jpg",
-      "work_key": "jessie-buckley|c-jessie-buckley",
-      "subject": "c-jessie-buckley",
-      "visual_family": "c-jessie-buckley",
-      "person_verified": true
-    },
-    "batch_date": "2026-11-28",
-    "sha256": "222c4b72ae6a5dc7d6d2c5b77ae6645bd70553b02d602d83547edcb1f99334ff"
-  },
+  "last_published_at": "2026-11-29T00:47:36.233284+00:00",
+  "pending": null,
   "publications": [
     {
       "object_id": 436528,
@@ -3772,9 +3718,20 @@
       "rubric": "painting",
       "subject": "p-bogatyrs",
       "batch_date": "2026-11-22"
+    },
+    {
+      "object_id": -2300000353,
+      "message_ids": [
+        521
+      ],
+      "source_url": "https://www.oscars.org/oscars/ceremonies/2026",
+      "published_at": "2026-11-29T00:47:36.233284+00:00",
+      "rubric": "celebrities",
+      "subject": "c-jessie-buckley",
+      "batch_date": "2026-11-28"
     }
   ],
-  "next_rubric_index": 3,
+  "next_rubric_index": 0,
   "daily_batches": {
     "2026-11-02": {
       "completed": 15,
@@ -3810,6 +3767,10 @@
     },
     "2026-11-22": {
       "completed": 15,
+      "target": 15
+    },
+    "2026-11-28": {
+      "completed": 1,
       "target": 15
     }
   },
@@ -5531,16 +5492,6 @@
   },
   "recent_content": [
     {
-      "creator": "",
-      "visual_family": "",
-      "image": "https://images.metmuseum.org/CRDImages/cl/web-large/cdi08-164-10s1.jpg",
-      "work_key": "|capital",
-      "rubric": "quiz",
-      "subject": "Скульптура",
-      "angle": 0,
-      "quiz_format": "medium"
-    },
-    {
       "creator": "chanel",
       "visual_family": "contemporary-fashion",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Marina_Ruy_Barbosa_no_desfile_da_Chanel_na_Semana_de_Moda_de_Paris_2.jpg/1280px-Marina_Ruy_Barbosa_no_desfile_da_Chanel_na_Semana_de_Moda_de_Paris_2.jpg",
@@ -6343,6 +6294,14 @@
       "work_key": "виктор васнецов|p-bogatyrs",
       "rubric": "painting",
       "subject": "p-bogatyrs"
+    },
+    {
+      "creator": "jessie-buckley",
+      "visual_family": "c-jessie-buckley",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Jessie_Buckley.jpg",
+      "work_key": "jessie-buckley|c-jessie-buckley",
+      "rubric": "celebrities",
+      "subject": "c-jessie-buckley"
     }
   ],
   "editorial_policy_version": "2026-11-08-four-rubrics",
