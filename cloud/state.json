@@ -337,51 +337,11 @@
     -2300000362,
     -2300000355,
     -2300000359,
-    -2300000351
+    -2300000351,
+    -2300000363
   ],
-  "last_published_at": "2026-11-29T00:48:17.401689+00:00",
-  "pending": {
-    "object_id": -2300000363,
-    "attempted_at": "2026-11-29T00:48:19.664941+00:00",
-    "post": {
-      "provider": "modern-editorial",
-      "kind": "article",
-      "object_id": -2300000363,
-      "rubric": "painting",
-      "topic": "Рембрандт: два пятна света в «Ночном дозоре»",
-      "caption": "🖼 Известные картины\nРембрандт: два пятна света в «Ночном дозоре»\n\nВ „Ночном дозоре“ Рембрандт направляет взгляд светом. Рука капитана выделяется посреди толпы, а чуть дальше освещена девочка. Рейксмюсеум называет её талисманом роты. Эти два светлых пятна помогают увидеть, как художник выстраивает движение в большом групповом портрете.\n\nИсточник: Рейксмюсеум\nРепродукция: Рембрандт · Public domain",
-      "caption_entities": [],
-      "images": [
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/The_Nightwatch_by_Rembrandt_-_Rijksmuseum.jpg/1280px-The_Nightwatch_by_Rembrandt_-_Rijksmuseum.jpg"
-      ],
-      "licensed_images": [
-        {
-          "title": "The_Nightwatch_by_Rembrandt_-_Rijksmuseum.jpg",
-          "artist": "Рембрандт",
-          "license": "Public domain",
-          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/The_Nightwatch_by_Rembrandt_-_Rijksmuseum.jpg/1280px-The_Nightwatch_by_Rembrandt_-_Rijksmuseum.jpg",
-          "source_url": "https://commons.wikimedia.org/wiki/File:The_Nightwatch_by_Rembrandt_-_Rijksmuseum.jpg",
-          "width": 1280,
-          "height": 1041
-        }
-      ],
-      "source_url": "https://www.rijksmuseum.nl/en/collection/object/The-Night-Watch-Militia-Company-of-District-II-under-the-Command-of-Captain-Frans-Banninck-Cocq--3137deb45cd7765f9a76084a16c99544",
-      "source_name": "Рейксмюсеум",
-      "modern_year": 1642,
-      "editorial_reviewed": true,
-      "source_verified_at": "2026-11-28T12:00:00+00:00",
-      "photo_verified_at": "2026-11-28T12:00:00+00:00",
-      "creator": "rembrandt",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/The_Nightwatch_by_Rembrandt_-_Rijksmuseum.jpg/1280px-The_Nightwatch_by_Rembrandt_-_Rijksmuseum.jpg",
-      "work_key": "rembrandt|p-the-night-watch",
-      "subject": "p-the-night-watch",
-      "visual_family": "p-the-night-watch",
-      "famous_work_verified": true,
-      "artwork_public_domain_verified": true
-    },
-    "batch_date": "2026-11-28",
-    "sha256": "66479942c00b3c485dd05d1da1b7f8643efacb9046369ef0016654cccc03e7c8"
-  },
+  "last_published_at": "2026-11-29T00:48:21.114389+00:00",
+  "pending": null,
   "publications": [
     {
       "object_id": 436528,
@@ -3890,9 +3850,20 @@
       "rubric": "architecture",
       "subject": "a-markthal",
       "batch_date": "2026-11-28"
+    },
+    {
+      "object_id": -2300000363,
+      "message_ids": [
+        532
+      ],
+      "source_url": "https://www.rijksmuseum.nl/en/collection/object/The-Night-Watch-Militia-Company-of-District-II-under-the-Command-of-Captain-Frans-Banninck-Cocq--3137deb45cd7765f9a76084a16c99544",
+      "published_at": "2026-11-29T00:48:21.114389+00:00",
+      "rubric": "painting",
+      "subject": "p-the-night-watch",
+      "batch_date": "2026-11-28"
     }
   ],
-  "next_rubric_index": 2,
+  "next_rubric_index": 3,
   "daily_batches": {
     "2026-11-02": {
       "completed": 15,
@@ -3931,7 +3902,7 @@
       "target": 15
     },
     "2026-11-28": {
-      "completed": 11,
+      "completed": 12,
       "target": 15
     }
   },
@@ -5653,14 +5624,6 @@
   },
   "recent_content": [
     {
-      "creator": "ленка гусарикова",
-      "visual_family": "contemporary-women",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Lenka-husarikova-to-the-angel-150-150-2023-oilpainting-big.png",
-      "work_key": "ленка гусарикова|«to the angel», 2023: танграм в живописи",
-      "rubric": "women",
-      "subject": "«To the Angel», 2023: танграм в живописи"
-    },
-    {
       "creator": "дамьен беррар",
       "visual_family": "contemporary-painting",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/NUM-100_Damien-Berrard.jpg/1280px-NUM-100_Damien-Berrard.jpg",
@@ -6458,6 +6421,14 @@
       "work_key": "mvrdv|a-markthal",
       "rubric": "architecture",
       "subject": "a-markthal"
+    },
+    {
+      "creator": "rembrandt",
+      "visual_family": "p-the-night-watch",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/The_Nightwatch_by_Rembrandt_-_Rijksmuseum.jpg/1280px-The_Nightwatch_by_Rembrandt_-_Rijksmuseum.jpg",
+      "work_key": "rembrandt|p-the-night-watch",
+      "rubric": "painting",
+      "subject": "p-the-night-watch"
     }
   ],
   "editorial_policy_version": "2026-11-08-four-rubrics",
