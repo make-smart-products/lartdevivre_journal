@@ -342,7 +342,60 @@
     -2300000356
   ],
   "last_published_at": "2026-11-29T00:48:25.576477+00:00",
-  "pending": null,
+  "pending": {
+    "object_id": -2300000360,
+    "attempted_at": "2026-11-29T00:48:27.830675+00:00",
+    "post": {
+      "provider": "modern-editorial",
+      "kind": "article",
+      "object_id": -2300000360,
+      "rubric": "fashion",
+      "topic": "Celine: два воротника в одном образе",
+      "caption": "👗 Современная мода\nCeline: два воротника в одном образе\n\nВ коллекции Celine осень–зима 2026/27 Майкл Райдер предложил носить рубашки слоями, оставляя оба воротника на виду. В других образах поверх пиджаков повязали свитеры, а расклешённые брюки открывали обувь. Эти приёмы показали в Париже 7 марта 2026 года. На снимке с показа — актриса Пэ Су Джи.\n\nИсточник: LVMH\nФото: Marie Claire Korea · CC BY 4.0",
+      "caption_entities": [
+        {
+          "type": "text_link",
+          "offset": 373,
+          "length": 18,
+          "url": "https://commons.wikimedia.org/wiki/File:Bae_Suzy_at_the_2026_Paris_Fashion_Week,_7_March_2026_01.png"
+        },
+        {
+          "type": "text_link",
+          "offset": 394,
+          "length": 9,
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/4/4d/Bae_Suzy_at_the_2026_Paris_Fashion_Week%2C_7_March_2026_01.png"
+      ],
+      "licensed_images": [
+        {
+          "title": "Bae_Suzy_at_the_2026_Paris_Fashion_Week,_7_March_2026_01.png",
+          "artist": "Marie Claire Korea",
+          "license": "CC BY 4.0",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Bae_Suzy_at_the_2026_Paris_Fashion_Week%2C_7_March_2026_01.png",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Bae_Suzy_at_the_2026_Paris_Fashion_Week,_7_March_2026_01.png",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "width": 464,
+          "height": 708
+        }
+      ],
+      "source_url": "https://www.lvmh.com/en/news-lvmh/style-and-flair-at-the-celine-winter-2026-show",
+      "source_name": "LVMH",
+      "modern_year": 2026,
+      "editorial_reviewed": true,
+      "source_verified_at": "2026-11-28T12:00:00+00:00",
+      "photo_verified_at": "2026-11-28T12:00:00+00:00",
+      "creator": "celine",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Bae_Suzy_at_the_2026_Paris_Fashion_Week%2C_7_March_2026_01.png",
+      "work_key": "celine|f-celine-winter-2026",
+      "subject": "f-celine-winter-2026",
+      "visual_family": "f-celine-winter-2026"
+    },
+    "batch_date": "2026-11-28",
+    "sha256": "b2aacf579abc1e552fa0c43a45b6f7d09989296b3f4116cec1c2347b284711c6"
+  },
   "publications": [
     {
       "object_id": 436528,
