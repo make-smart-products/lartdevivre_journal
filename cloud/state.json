@@ -343,7 +343,60 @@
     -2300000360
   ],
   "last_published_at": "2026-11-29T00:48:29.793399+00:00",
-  "pending": null,
+  "pending": {
+    "object_id": -2300000352,
+    "attempted_at": "2026-11-29T00:48:32.087300+00:00",
+    "post": {
+      "provider": "modern-editorial",
+      "kind": "article",
+      "object_id": -2300000352,
+      "rubric": "architecture",
+      "topic": "Рельсы в библиотеке LocHal",
+      "caption": "🏛 Современная архитектура\nРельсы в библиотеке LocHal\n\nКрупные окна LocHal в Тилбурге выдают прошлое здания. Здесь обслуживали локомотивы, а теперь в зале работает публичная библиотека. В бетоне сохранили старые рельсы. Сегодня по ним можно передвигать три больших стола на колёсах. Из двух столов собирают сцену, а широкая лестница превращается в трибуну.\n\nИсточник: Mecanoo\nФото: G.Lanting · CC BY 4.0",
+      "caption_entities": [
+        {
+          "type": "text_link",
+          "offset": 382,
+          "length": 9,
+          "url": "https://commons.wikimedia.org/wiki/File:LocHal_Tilburg_P1360300.jpg"
+        },
+        {
+          "type": "text_link",
+          "offset": 394,
+          "length": 9,
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/LocHal_Tilburg_P1360300.jpg/1280px-LocHal_Tilburg_P1360300.jpg"
+      ],
+      "licensed_images": [
+        {
+          "title": "LocHal_Tilburg_P1360300.jpg",
+          "artist": "G.Lanting",
+          "license": "CC BY 4.0",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/LocHal_Tilburg_P1360300.jpg/1280px-LocHal_Tilburg_P1360300.jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File:LocHal_Tilburg_P1360300.jpg",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "width": 1280,
+          "height": 855
+        }
+      ],
+      "source_url": "https://www.mecanoo.nl/Projects/project/221/LocHal-Library",
+      "source_name": "Mecanoo",
+      "modern_year": 2018,
+      "editorial_reviewed": true,
+      "source_verified_at": "2026-11-28T12:00:00+00:00",
+      "photo_verified_at": "2026-11-28T12:00:00+00:00",
+      "creator": "mecanoo",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/LocHal_Tilburg_P1360300.jpg/1280px-LocHal_Tilburg_P1360300.jpg",
+      "work_key": "mecanoo|a-lochal",
+      "subject": "a-lochal",
+      "visual_family": "a-lochal"
+    },
+    "batch_date": "2026-11-28",
+    "sha256": "836cced6caf5de0fbee3b2f2463813b6f8b6644615736a51903a67fa7f9316a8"
+  },
   "publications": [
     {
       "object_id": 436528,
