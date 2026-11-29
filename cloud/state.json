@@ -333,51 +333,11 @@
     -2300000361,
     -2300000354,
     -2300000358,
-    -2300000350
+    -2300000350,
+    -2300000362
   ],
-  "last_published_at": "2026-11-29T00:48:01.969907+00:00",
-  "pending": {
-    "object_id": -2300000362,
-    "attempted_at": "2026-11-29T00:48:04.259772+00:00",
-    "post": {
-      "provider": "modern-editorial",
-      "kind": "article",
-      "object_id": -2300000362,
-      "rubric": "painting",
-      "topic": "Гольбейн: загадка на переднем плане «Послов»",
-      "caption": "🖼 Известные картины\nГольбейн: загадка на переднем плане «Послов»\n\nМежду ногами двух послов проходит светлая вытянутая форма. Если посмотреть на картину сбоку под определённым углом, в ней проступит череп. Гольбейн спрятал его прямо на переднем плане, среди подробно выписанных тканей и предметов. Чтобы увидеть разгадку, зрителю нужно сменить точку зрения.\n\nИсточник: Национальная галерея, Лондон\nРепродукция: Ганс Гольбейн Младший · Public domain",
-      "caption_entities": [],
-      "images": [
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg/1280px-Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg"
-      ],
-      "licensed_images": [
-        {
-          "title": "Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg",
-          "artist": "Ганс Гольбейн Младший",
-          "license": "Public domain",
-          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg/1280px-Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg",
-          "source_url": "https://commons.wikimedia.org/wiki/File:Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg",
-          "width": 1280,
-          "height": 1261
-        }
-      ],
-      "source_url": "https://www.nationalgallery.org.uk/paintings/hans-holbein-the-younger-the-ambassadors",
-      "source_name": "Национальная галерея, Лондон",
-      "modern_year": 1533,
-      "editorial_reviewed": true,
-      "source_verified_at": "2026-11-28T12:00:00+00:00",
-      "photo_verified_at": "2026-11-28T12:00:00+00:00",
-      "creator": "hans-holbein-the-younger",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg/1280px-Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg",
-      "work_key": "hans-holbein-the-younger|p-the-ambassadors",
-      "subject": "p-the-ambassadors",
-      "visual_family": "p-the-ambassadors",
-      "famous_work_verified": true,
-      "artwork_public_domain_verified": true
-    },
-    "batch_date": "2026-11-28",
-    "sha256": "cba76df64ab5b37812fd2ceff34b049770fa5725e9adeb969a458ebb2d47cc63"
-  },
+  "last_published_at": "2026-11-29T00:48:05.646349+00:00",
+  "pending": null,
   "publications": [
     {
       "object_id": 436528,
@@ -3842,9 +3802,20 @@
       "rubric": "architecture",
       "subject": "a-the-hepworth-wakefield",
       "batch_date": "2026-11-28"
+    },
+    {
+      "object_id": -2300000362,
+      "message_ids": [
+        528
+      ],
+      "source_url": "https://www.nationalgallery.org.uk/paintings/hans-holbein-the-younger-the-ambassadors",
+      "published_at": "2026-11-29T00:48:05.646349+00:00",
+      "rubric": "painting",
+      "subject": "p-the-ambassadors",
+      "batch_date": "2026-11-28"
     }
   ],
-  "next_rubric_index": 2,
+  "next_rubric_index": 3,
   "daily_batches": {
     "2026-11-02": {
       "completed": 15,
@@ -3883,7 +3854,7 @@
       "target": 15
     },
     "2026-11-28": {
-      "completed": 7,
+      "completed": 8,
       "target": 15
     }
   },
@@ -5605,16 +5576,6 @@
   },
   "recent_content": [
     {
-      "creator": "jacques callot",
-      "visual_family": "",
-      "image": "https://images.metmuseum.org/CRDImages/dp/web-large/DP890654.jpg",
-      "work_key": "jacques callot|la dame a la grande collerette et a la coiffe retombant en arrière (the lady with the large collar and a headdress that falls to the back), from \"la noblesse\" (the nobility)",
-      "rubric": "quiz",
-      "subject": "Печатная графика",
-      "angle": 0,
-      "quiz_format": "technique"
-    },
-    {
       "creator": "hermes",
       "visual_family": "contemporary-fashion",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Wolford_Fatal_dress_in_black_with_long_evening_gloves.jpg/1280px-Wolford_Fatal_dress_in_black_with_long_evening_gloves.jpg",
@@ -6413,6 +6374,14 @@
       "work_key": "david-chipperfield|a-the-hepworth-wakefield",
       "rubric": "architecture",
       "subject": "a-the-hepworth-wakefield"
+    },
+    {
+      "creator": "hans-holbein-the-younger",
+      "visual_family": "p-the-ambassadors",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg/1280px-Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg",
+      "work_key": "hans-holbein-the-younger|p-the-ambassadors",
+      "rubric": "painting",
+      "subject": "p-the-ambassadors"
     }
   ],
   "editorial_policy_version": "2026-11-08-four-rubrics",
