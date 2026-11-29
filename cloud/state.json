@@ -336,63 +336,11 @@
     -2300000350,
     -2300000362,
     -2300000355,
-    -2300000359
+    -2300000359,
+    -2300000351
   ],
-  "last_published_at": "2026-11-29T00:48:12.666195+00:00",
-  "pending": {
-    "object_id": -2300000351,
-    "attempted_at": "2026-11-29T00:48:14.928640+00:00",
-    "post": {
-      "provider": "modern-editorial",
-      "kind": "article",
-      "object_id": -2300000351,
-      "rubric": "architecture",
-      "topic": "Роттердамский рынок под жилой аркой",
-      "caption": "🏛 Современная архитектура\nРоттердамский рынок под жилой аркой\n\nБольшая арка роттердамского Markthal состоит из 228 квартир. Под ними работает крытый рынок, а часть окон выходит прямо в торговый зал. Архитекторы предусмотрели тройное остекление этих окон, чтобы в квартиры не проникали шум и запахи. Рынок здесь стал частью жилого дома.\n\nИсточник: MVRDV\nФото: Zanderxo · CC BY-SA 4.0",
-      "caption_entities": [
-        {
-          "type": "text_link",
-          "offset": 360,
-          "length": 8,
-          "url": "https://commons.wikimedia.org/wiki/File:Rotterdam_Markthal_Exterior_Facade.jpg"
-        },
-        {
-          "type": "text_link",
-          "offset": 371,
-          "length": 12,
-          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
-        }
-      ],
-      "images": [
-        "https://upload.wikimedia.org/wikipedia/commons/2/2a/Rotterdam_Markthal_Exterior_Facade.jpg"
-      ],
-      "licensed_images": [
-        {
-          "title": "Rotterdam_Markthal_Exterior_Facade.jpg",
-          "artist": "Zanderxo",
-          "license": "CC BY-SA 4.0",
-          "image": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Rotterdam_Markthal_Exterior_Facade.jpg",
-          "source_url": "https://commons.wikimedia.org/wiki/File:Rotterdam_Markthal_Exterior_Facade.jpg",
-          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-          "width": 2048,
-          "height": 1367
-        }
-      ],
-      "source_url": "https://www.mvrdv.com/news/248/markthal-rotterdam-opens-today",
-      "source_name": "MVRDV",
-      "modern_year": 2014,
-      "editorial_reviewed": true,
-      "source_verified_at": "2026-11-28T12:00:00+00:00",
-      "photo_verified_at": "2026-11-28T12:00:00+00:00",
-      "creator": "mvrdv",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Rotterdam_Markthal_Exterior_Facade.jpg",
-      "work_key": "mvrdv|a-markthal",
-      "subject": "a-markthal",
-      "visual_family": "a-markthal"
-    },
-    "batch_date": "2026-11-28",
-    "sha256": "b29f4e6c46a9d75dfb30dbc0b0eb307f9d5d7049249e893b7d4c5f7a9fd3ab20"
-  },
+  "last_published_at": "2026-11-29T00:48:17.401689+00:00",
+  "pending": null,
   "publications": [
     {
       "object_id": 436528,
@@ -3890,9 +3838,20 @@
       "rubric": "fashion",
       "subject": "f-heidi-klum-met-gala-2026",
       "batch_date": "2026-11-28"
+    },
+    {
+      "object_id": -2300000351,
+      "message_ids": [
+        531
+      ],
+      "source_url": "https://www.mvrdv.com/news/248/markthal-rotterdam-opens-today",
+      "published_at": "2026-11-29T00:48:17.401689+00:00",
+      "rubric": "architecture",
+      "subject": "a-markthal",
+      "batch_date": "2026-11-28"
     }
   ],
-  "next_rubric_index": 1,
+  "next_rubric_index": 2,
   "daily_batches": {
     "2026-11-02": {
       "completed": 15,
@@ -3931,7 +3890,7 @@
       "target": 15
     },
     "2026-11-28": {
-      "completed": 10,
+      "completed": 11,
       "target": 15
     }
   },
@@ -5653,15 +5612,6 @@
   },
   "recent_content": [
     {
-      "creator": "stefano della bella",
-      "visual_family": "",
-      "image": "https://images.metmuseum.org/CRDImages/dp/web-large/DP833264.jpg",
-      "work_key": "stefano della bella|interior of the church of san lorenzo in florence, five pillars, each with a large figure of death on a pedestal, ten hooded figures with staffs in foreground, two altars in the background, cartouches containing female figures above, from \"ceremonies for the funeral of emperor ferdinand ii\" (funérailles de l'empereur ferdinand ii)",
-      "rubric": "travel",
-      "subject": "Florence",
-      "angle": 1
-    },
-    {
       "creator": "ленка гусарикова",
       "visual_family": "contemporary-women",
       "image": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Lenka-husarikova-to-the-angel-150-150-2023-oilpainting-big.png",
@@ -6459,6 +6409,14 @@
       "work_key": "mike-marino|f-heidi-klum-met-gala-2026",
       "rubric": "fashion",
       "subject": "f-heidi-klum-met-gala-2026"
+    },
+    {
+      "creator": "mvrdv",
+      "visual_family": "a-markthal",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Rotterdam_Markthal_Exterior_Facade.jpg",
+      "work_key": "mvrdv|a-markthal",
+      "rubric": "architecture",
+      "subject": "a-markthal"
     }
   ],
   "editorial_policy_version": "2026-11-08-four-rubrics",
