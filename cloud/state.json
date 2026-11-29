@@ -339,63 +339,11 @@
     -2300000359,
     -2300000351,
     -2300000363,
-    -2300000356
+    -2300000356,
+    -2300000360
   ],
-  "last_published_at": "2026-11-29T00:48:25.576477+00:00",
-  "pending": {
-    "object_id": -2300000360,
-    "attempted_at": "2026-11-29T00:48:27.830675+00:00",
-    "post": {
-      "provider": "modern-editorial",
-      "kind": "article",
-      "object_id": -2300000360,
-      "rubric": "fashion",
-      "topic": "Celine: два воротника в одном образе",
-      "caption": "👗 Современная мода\nCeline: два воротника в одном образе\n\nВ коллекции Celine осень–зима 2026/27 Майкл Райдер предложил носить рубашки слоями, оставляя оба воротника на виду. В других образах поверх пиджаков повязали свитеры, а расклешённые брюки открывали обувь. Эти приёмы показали в Париже 7 марта 2026 года. На снимке с показа — актриса Пэ Су Джи.\n\nИсточник: LVMH\nФото: Marie Claire Korea · CC BY 4.0",
-      "caption_entities": [
-        {
-          "type": "text_link",
-          "offset": 373,
-          "length": 18,
-          "url": "https://commons.wikimedia.org/wiki/File:Bae_Suzy_at_the_2026_Paris_Fashion_Week,_7_March_2026_01.png"
-        },
-        {
-          "type": "text_link",
-          "offset": 394,
-          "length": 9,
-          "url": "https://creativecommons.org/licenses/by/4.0/"
-        }
-      ],
-      "images": [
-        "https://upload.wikimedia.org/wikipedia/commons/4/4d/Bae_Suzy_at_the_2026_Paris_Fashion_Week%2C_7_March_2026_01.png"
-      ],
-      "licensed_images": [
-        {
-          "title": "Bae_Suzy_at_the_2026_Paris_Fashion_Week,_7_March_2026_01.png",
-          "artist": "Marie Claire Korea",
-          "license": "CC BY 4.0",
-          "image": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Bae_Suzy_at_the_2026_Paris_Fashion_Week%2C_7_March_2026_01.png",
-          "source_url": "https://commons.wikimedia.org/wiki/File:Bae_Suzy_at_the_2026_Paris_Fashion_Week,_7_March_2026_01.png",
-          "license_url": "https://creativecommons.org/licenses/by/4.0/",
-          "width": 464,
-          "height": 708
-        }
-      ],
-      "source_url": "https://www.lvmh.com/en/news-lvmh/style-and-flair-at-the-celine-winter-2026-show",
-      "source_name": "LVMH",
-      "modern_year": 2026,
-      "editorial_reviewed": true,
-      "source_verified_at": "2026-11-28T12:00:00+00:00",
-      "photo_verified_at": "2026-11-28T12:00:00+00:00",
-      "creator": "celine",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Bae_Suzy_at_the_2026_Paris_Fashion_Week%2C_7_March_2026_01.png",
-      "work_key": "celine|f-celine-winter-2026",
-      "subject": "f-celine-winter-2026",
-      "visual_family": "f-celine-winter-2026"
-    },
-    "batch_date": "2026-11-28",
-    "sha256": "b2aacf579abc1e552fa0c43a45b6f7d09989296b3f4116cec1c2347b284711c6"
-  },
+  "last_published_at": "2026-11-29T00:48:29.793399+00:00",
+  "pending": null,
   "publications": [
     {
       "object_id": 436528,
@@ -3926,9 +3874,20 @@
       "rubric": "celebrities",
       "subject": "c-teyana-taylor",
       "batch_date": "2026-11-28"
+    },
+    {
+      "object_id": -2300000360,
+      "message_ids": [
+        534
+      ],
+      "source_url": "https://www.lvmh.com/en/news-lvmh/style-and-flair-at-the-celine-winter-2026-show",
+      "published_at": "2026-11-29T00:48:29.793399+00:00",
+      "rubric": "fashion",
+      "subject": "f-celine-winter-2026",
+      "batch_date": "2026-11-28"
     }
   ],
-  "next_rubric_index": 0,
+  "next_rubric_index": 1,
   "daily_batches": {
     "2026-11-02": {
       "completed": 15,
@@ -3967,7 +3926,7 @@
       "target": 15
     },
     "2026-11-28": {
-      "completed": 13,
+      "completed": 14,
       "target": 15
     }
   },
@@ -5689,16 +5648,6 @@
   },
   "recent_content": [
     {
-      "creator": "william s. kimball & company",
-      "visual_family": "",
-      "image": "https://images.metmuseum.org/CRDImages/dp/web-large/DPB871459.jpg",
-      "work_key": "william s. kimball & company|mlle. myrtle, from the actresses series (n203) issued by wm. s. kimball & co.",
-      "rubric": "quiz",
-      "subject": "Фотография",
-      "angle": 0,
-      "quiz_format": "artist"
-    },
-    {
       "creator": "stella mccartney",
       "visual_family": "contemporary-fashion",
       "image": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Marina_Ruy_Barbosa_no_desfile_da_Chlo%C3%A9_na_Semana_de_Moda_de_Paris.jpg",
@@ -6494,6 +6443,14 @@
       "work_key": "teyana-taylor|c-teyana-taylor",
       "rubric": "celebrities",
       "subject": "c-teyana-taylor"
+    },
+    {
+      "creator": "celine",
+      "visual_family": "f-celine-winter-2026",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Bae_Suzy_at_the_2026_Paris_Fashion_Week%2C_7_March_2026_01.png",
+      "work_key": "celine|f-celine-winter-2026",
+      "rubric": "fashion",
+      "subject": "f-celine-winter-2026"
     }
   ],
   "editorial_policy_version": "2026-11-08-four-rubrics",
