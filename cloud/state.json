@@ -334,65 +334,11 @@
     -2300000354,
     -2300000358,
     -2300000350,
-    -2300000362
+    -2300000362,
+    -2300000355
   ],
-  "last_published_at": "2026-11-29T00:48:05.646349+00:00",
-  "pending": {
-    "object_id": -2300000355,
-    "attempted_at": "2026-11-29T00:48:07.808269+00:00",
-    "post": {
-      "provider": "modern-editorial",
-      "kind": "article",
-      "object_id": -2300000355,
-      "rubric": "celebrities",
-      "topic": "Лили Гладстоун: Канны с двух сторон",
-      "caption": "✨ Модели, актрисы и знаменитости\nЛили Гладстоун: Канны с двух сторон\n\nВ 2023 году „Убийцы цветочной луны“ показали в Каннах. За главную роль в фильме Лили Гладстоун номинировали на „Оскар“ в 2024-м. В мае того же года она вернулась на фестиваль уже как член жюри основного конкурса. Портрет сделан в Каннах в тот год, когда она участвовала в выборе лауреатов.\n\nИсточник: Академия кинематографических искусств и наук\nФото: Frank Sun · CC BY-SA 4.0",
-      "caption_entities": [
-        {
-          "type": "text_link",
-          "offset": 422,
-          "length": 9,
-          "url": "https://commons.wikimedia.org/wiki/File:Lily_Gladstone_at_the_2024_Cannes_Film_Festival_(cropped).jpg"
-        },
-        {
-          "type": "text_link",
-          "offset": 434,
-          "length": 12,
-          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
-        }
-      ],
-      "images": [
-        "https://upload.wikimedia.org/wikipedia/commons/f/f9/Lily_Gladstone_at_the_2024_Cannes_Film_Festival_%28cropped%29.jpg"
-      ],
-      "licensed_images": [
-        {
-          "title": "Lily_Gladstone_at_the_2024_Cannes_Film_Festival_(cropped).jpg",
-          "artist": "Frank Sun",
-          "license": "CC BY-SA 4.0",
-          "image": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Lily_Gladstone_at_the_2024_Cannes_Film_Festival_%28cropped%29.jpg",
-          "source_url": "https://commons.wikimedia.org/wiki/File:Lily_Gladstone_at_the_2024_Cannes_Film_Festival_(cropped).jpg",
-          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-          "image_role": "portrait",
-          "width": 1218,
-          "height": 1458
-        }
-      ],
-      "source_url": "https://www.oscars.org/oscars/ceremonies/2024",
-      "source_name": "Академия кинематографических искусств и наук",
-      "modern_year": 2024,
-      "editorial_reviewed": true,
-      "source_verified_at": "2026-11-28T12:00:00+00:00",
-      "photo_verified_at": "2026-11-28T12:00:00+00:00",
-      "creator": "lily-gladstone",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Lily_Gladstone_at_the_2024_Cannes_Film_Festival_%28cropped%29.jpg",
-      "work_key": "lily-gladstone|c-lily-gladstone",
-      "subject": "c-lily-gladstone",
-      "visual_family": "c-lily-gladstone",
-      "person_verified": true
-    },
-    "batch_date": "2026-11-28",
-    "sha256": "ec743290f0b6502bc16bc4a8700fb93505d5ac7af183ff3a6116f7560f11cc86"
-  },
+  "last_published_at": "2026-11-29T00:48:09.066258+00:00",
+  "pending": null,
   "publications": [
     {
       "object_id": 436528,
@@ -3868,9 +3814,20 @@
       "rubric": "painting",
       "subject": "p-the-ambassadors",
       "batch_date": "2026-11-28"
+    },
+    {
+      "object_id": -2300000355,
+      "message_ids": [
+        529
+      ],
+      "source_url": "https://www.oscars.org/oscars/ceremonies/2024",
+      "published_at": "2026-11-29T00:48:09.066258+00:00",
+      "rubric": "celebrities",
+      "subject": "c-lily-gladstone",
+      "batch_date": "2026-11-28"
     }
   ],
-  "next_rubric_index": 3,
+  "next_rubric_index": 0,
   "daily_batches": {
     "2026-11-02": {
       "completed": 15,
@@ -3909,7 +3866,7 @@
       "target": 15
     },
     "2026-11-28": {
-      "completed": 8,
+      "completed": 9,
       "target": 15
     }
   },
@@ -5631,14 +5588,6 @@
   },
   "recent_content": [
     {
-      "creator": "hermes",
-      "visual_family": "contemporary-fashion",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Wolford_Fatal_dress_in_black_with_long_evening_gloves.jpg/1280px-Wolford_Fatal_dress_in_black_with_long_evening_gloves.jpg",
-      "work_key": "hermes|как работает один тёмный тон",
-      "rubric": "fashion",
-      "subject": "Как работает один тёмный тон"
-    },
-    {
       "creator": "herzog & de meuron",
       "visual_family": "contemporary-architecture",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/M%2B%2C_West_Kowloon_%28Hong_Kong%29.jpg/1280px-M%2B%2C_West_Kowloon_%28Hong_Kong%29.jpg",
@@ -6437,6 +6386,14 @@
       "work_key": "hans-holbein-the-younger|p-the-ambassadors",
       "rubric": "painting",
       "subject": "p-the-ambassadors"
+    },
+    {
+      "creator": "lily-gladstone",
+      "visual_family": "c-lily-gladstone",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Lily_Gladstone_at_the_2024_Cannes_Film_Festival_%28cropped%29.jpg",
+      "work_key": "lily-gladstone|c-lily-gladstone",
+      "rubric": "celebrities",
+      "subject": "c-lily-gladstone"
     }
   ],
   "editorial_policy_version": "2026-11-08-four-rubrics",
