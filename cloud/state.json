@@ -330,65 +330,11 @@
     -2300000353,
     -2300000357,
     -2300000349,
-    -2300000361
+    -2300000361,
+    -2300000354
   ],
-  "last_published_at": "2026-11-29T00:47:48.903815+00:00",
-  "pending": {
-    "object_id": -2300000354,
-    "attempted_at": "2026-11-29T00:47:51.168152+00:00",
-    "post": {
-      "provider": "modern-editorial",
-      "kind": "article",
-      "object_id": -2300000354,
-      "rubric": "celebrities",
-      "topic": "Эми Мэдиган: сорок лет между номинацией и победой",
-      "caption": "✨ Модели, актрисы и знаменитости\nЭми Мэдиган: сорок лет между номинацией и победой\n\nВ 1986 году Эми Мэдиган получила номинацию на „Оскар“ за роль второго плана в фильме Twice in a Lifetime. В 2026-м она победила в той же категории за „Орудия“. Между этими церемониями сорок лет. Две записи в архиве Академии хорошо показывают, каким длинным бывает путь от первой номинации до награды.\n\nИсточник: Академия кинематографических искусств и наук\nФото: Greg2600 · CC BY-SA 2.0",
-      "caption_entities": [
-        {
-          "type": "text_link",
-          "offset": 447,
-          "length": 8,
-          "url": "https://commons.wikimedia.org/wiki/File:Amy_Madigan_(40389212382).jpg"
-        },
-        {
-          "type": "text_link",
-          "offset": 458,
-          "length": 12,
-          "url": "https://creativecommons.org/licenses/by-sa/2.0/"
-        }
-      ],
-      "images": [
-        "https://upload.wikimedia.org/wikipedia/commons/d/da/Amy_Madigan_%2840389212382%29.jpg"
-      ],
-      "licensed_images": [
-        {
-          "title": "Amy_Madigan_(40389212382).jpg",
-          "artist": "Greg2600",
-          "license": "CC BY-SA 2.0",
-          "image": "https://upload.wikimedia.org/wikipedia/commons/d/da/Amy_Madigan_%2840389212382%29.jpg",
-          "source_url": "https://commons.wikimedia.org/wiki/File:Amy_Madigan_(40389212382).jpg",
-          "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
-          "image_role": "portrait",
-          "width": 1366,
-          "height": 1770
-        }
-      ],
-      "source_url": "https://www.oscars.org/oscars/ceremonies/2026",
-      "source_name": "Академия кинематографических искусств и наук",
-      "modern_year": 2026,
-      "editorial_reviewed": true,
-      "source_verified_at": "2026-11-28T12:00:00+00:00",
-      "photo_verified_at": "2026-11-28T12:00:00+00:00",
-      "creator": "amy-madigan",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/d/da/Amy_Madigan_%2840389212382%29.jpg",
-      "work_key": "amy-madigan|c-amy-madigan",
-      "subject": "c-amy-madigan",
-      "visual_family": "c-amy-madigan",
-      "person_verified": true
-    },
-    "batch_date": "2026-11-28",
-    "sha256": "aa3df3a9eae71f229db693ae1590c95630661a6a7e2d721ff218f84c46fd3b2e"
-  },
+  "last_published_at": "2026-11-29T00:47:53.329132+00:00",
+  "pending": null,
   "publications": [
     {
       "object_id": 436528,
@@ -3820,9 +3766,20 @@
       "rubric": "painting",
       "subject": "p-the-fighting-temeraire",
       "batch_date": "2026-11-28"
+    },
+    {
+      "object_id": -2300000354,
+      "message_ids": [
+        525
+      ],
+      "source_url": "https://www.oscars.org/oscars/ceremonies/2026",
+      "published_at": "2026-11-29T00:47:53.329132+00:00",
+      "rubric": "celebrities",
+      "subject": "c-amy-madigan",
+      "batch_date": "2026-11-28"
     }
   ],
-  "next_rubric_index": 3,
+  "next_rubric_index": 0,
   "daily_batches": {
     "2026-11-02": {
       "completed": 15,
@@ -3861,7 +3818,7 @@
       "target": 15
     },
     "2026-11-28": {
-      "completed": 4,
+      "completed": 5,
       "target": 15
     }
   },
@@ -5583,14 +5540,6 @@
   },
   "recent_content": [
     {
-      "creator": "симона ли",
-      "visual_family": "contemporary-women",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Simone_Leigh_2_%28cropped%29.jpg",
-      "work_key": "симона ли|художница, которую стоит знать: симона ли",
-      "rubric": "women",
-      "subject": "Художница, которую стоит знать: Симона Ли"
-    },
-    {
       "creator": "александр глухов",
       "visual_family": "contemporary-painting",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80_%D0%93%D0%BB%D1%83%D1%85%D0%BE%D0%B2._%D0%A2%D1%80%D0%B8%D0%BF%D1%82%D0%B8%D1%85_-_%D0%B2%D0%B5%D0%BB%D0%BE%D1%81%D0%B8%D0%BF%D0%B5%D0%B4%D0%BE-%D0%B3%D1%83%D0%BB%D1%8F%D0%BA%D0%B0._2020.png/1280px-%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80_%D0%93%D0%BB%D1%83%D1%85%D0%BE%D0%B2._%D0%A2%D1%80%D0%B8%D0%BF%D1%82%D0%B8%D1%85_-_%D0%B2%D0%B5%D0%BB%D0%BE%D1%81%D0%B8%D0%BF%D0%B5%D0%B4%D0%BE-%D0%B3%D1%83%D0%BB%D1%8F%D0%BA%D0%B0._2020.png",
@@ -6392,6 +6341,14 @@
       "work_key": "joseph-mallord-william-turner|p-the-fighting-temeraire",
       "rubric": "painting",
       "subject": "p-the-fighting-temeraire"
+    },
+    {
+      "creator": "amy-madigan",
+      "visual_family": "c-amy-madigan",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/da/Amy_Madigan_%2840389212382%29.jpg",
+      "work_key": "amy-madigan|c-amy-madigan",
+      "rubric": "celebrities",
+      "subject": "c-amy-madigan"
     }
   ],
   "editorial_policy_version": "2026-11-08-four-rubrics",
