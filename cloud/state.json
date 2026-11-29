@@ -335,7 +335,60 @@
     -2300000358
   ],
   "last_published_at": "2026-11-29T00:47:57.025247+00:00",
-  "pending": null,
+  "pending": {
+    "object_id": -2300000350,
+    "attempted_at": "2026-11-29T00:47:59.339856+00:00",
+    "post": {
+      "provider": "modern-editorial",
+      "kind": "article",
+      "object_id": -2300000350,
+      "rubric": "architecture",
+      "topic": "Галерея у реки Колдер",
+      "caption": "🏛 Современная архитектура\nГалерея у реки Колдер\n\nГалерея The Hepworth Wakefield стоит у реки Колдер. Со стороны воды бетонные объёмы подходят к реке почти так же, как старые склады и мельницы по соседству. Внутри скосы потолков меняются от зала к залу. Через длинные прорези в потолках рассеянный дневной свет попадает на скульптуры.\n\nИсточник: David Chipperfield Architects\nФото: Julian Osley · CC BY-SA 2.0",
+      "caption_entities": [
+        {
+          "type": "text_link",
+          "offset": 382,
+          "length": 12,
+          "url": "https://commons.wikimedia.org/wiki/File:The_Hepworth,_Wakefield_(5)_(geograph_2654578).jpg"
+        },
+        {
+          "type": "text_link",
+          "offset": 397,
+          "length": 12,
+          "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+        }
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/d/dc/The_Hepworth%2C_Wakefield_%285%29_%28geograph_2654578%29.jpg"
+      ],
+      "licensed_images": [
+        {
+          "title": "The_Hepworth,_Wakefield_(5)_(geograph_2654578).jpg",
+          "artist": "Julian Osley",
+          "license": "CC BY-SA 2.0",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/d/dc/The_Hepworth%2C_Wakefield_%285%29_%28geograph_2654578%29.jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File:The_Hepworth,_Wakefield_(5)_(geograph_2654578).jpg",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "width": 3510,
+          "height": 2482
+        }
+      ],
+      "source_url": "https://davidchipperfield.com/projects/the-hepworth-wakefield",
+      "source_name": "David Chipperfield Architects",
+      "modern_year": 2011,
+      "editorial_reviewed": true,
+      "source_verified_at": "2026-11-28T12:00:00+00:00",
+      "photo_verified_at": "2026-11-28T12:00:00+00:00",
+      "creator": "david-chipperfield",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dc/The_Hepworth%2C_Wakefield_%285%29_%28geograph_2654578%29.jpg",
+      "work_key": "david-chipperfield|a-the-hepworth-wakefield",
+      "subject": "a-the-hepworth-wakefield",
+      "visual_family": "a-the-hepworth-wakefield"
+    },
+    "batch_date": "2026-11-28",
+    "sha256": "82db930744eb1fce125642a1858c9718028e80e75b948a585f89c6bd251a5825"
+  },
   "publications": [
     {
       "object_id": 436528,
