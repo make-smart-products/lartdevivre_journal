@@ -338,65 +338,11 @@
     -2300000355,
     -2300000359,
     -2300000351,
-    -2300000363
+    -2300000363,
+    -2300000356
   ],
-  "last_published_at": "2026-11-29T00:48:21.114389+00:00",
-  "pending": {
-    "object_id": -2300000356,
-    "attempted_at": "2026-11-29T00:48:23.570438+00:00",
-    "post": {
-      "provider": "modern-editorial",
-      "kind": "article",
-      "object_id": -2300000356,
-      "rubric": "celebrities",
-      "topic": "Тейяна Тейлор: от «Сандэнса» до «Оскара»",
-      "caption": "✨ Модели, актрисы и знаменитости\nТейяна Тейлор: от «Сандэнса» до «Оскара»\n\nНа „Оскаре“ 2026 года Тейяну Тейлор номинировали за роль второго плана в „Битве за битвой“. Сам фильм получил награду за лучшую картину. В 2023 году Тейлор сыграла Инес в фильме A Thousand and One, который получил Гран-при жюри «Сандэнса\n\nИсточник: Академия кинематографических искусств и наук\nФото: Kolby Ari · CC BY-SA 4.0",
-      "caption_entities": [
-        {
-          "type": "text_link",
-          "offset": 375,
-          "length": 9,
-          "url": "https://commons.wikimedia.org/wiki/File:Teyana_Taylor_(7).jpg"
-        },
-        {
-          "type": "text_link",
-          "offset": 387,
-          "length": 12,
-          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
-        }
-      ],
-      "images": [
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Teyana_Taylor_%287%29.jpg/960px-Teyana_Taylor_%287%29.jpg"
-      ],
-      "licensed_images": [
-        {
-          "title": "Teyana_Taylor_(7).jpg",
-          "artist": "Kolby Ari",
-          "license": "CC BY-SA 4.0",
-          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Teyana_Taylor_%287%29.jpg/960px-Teyana_Taylor_%287%29.jpg",
-          "source_url": "https://commons.wikimedia.org/wiki/File:Teyana_Taylor_(7).jpg",
-          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-          "image_role": "portrait",
-          "width": 960,
-          "height": 1440
-        }
-      ],
-      "source_url": "https://www.oscars.org/oscars/ceremonies/2026",
-      "source_name": "Академия кинематографических искусств и наук",
-      "modern_year": 2026,
-      "editorial_reviewed": true,
-      "source_verified_at": "2026-11-28T12:00:00+00:00",
-      "photo_verified_at": "2026-11-28T12:00:00+00:00",
-      "creator": "teyana-taylor",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Teyana_Taylor_%287%29.jpg/960px-Teyana_Taylor_%287%29.jpg",
-      "work_key": "teyana-taylor|c-teyana-taylor",
-      "subject": "c-teyana-taylor",
-      "visual_family": "c-teyana-taylor",
-      "person_verified": true
-    },
-    "batch_date": "2026-11-28",
-    "sha256": "8998065a1c5c0b1487dbcc9bd313c6fe5e8b86d3b1bc114c21b3fbe6515245cc"
-  },
+  "last_published_at": "2026-11-29T00:48:25.576477+00:00",
+  "pending": null,
   "publications": [
     {
       "object_id": 436528,
@@ -3916,9 +3862,20 @@
       "rubric": "painting",
       "subject": "p-the-night-watch",
       "batch_date": "2026-11-28"
+    },
+    {
+      "object_id": -2300000356,
+      "message_ids": [
+        533
+      ],
+      "source_url": "https://www.oscars.org/oscars/ceremonies/2026",
+      "published_at": "2026-11-29T00:48:25.576477+00:00",
+      "rubric": "celebrities",
+      "subject": "c-teyana-taylor",
+      "batch_date": "2026-11-28"
     }
   ],
-  "next_rubric_index": 3,
+  "next_rubric_index": 0,
   "daily_batches": {
     "2026-11-02": {
       "completed": 15,
@@ -3957,7 +3914,7 @@
       "target": 15
     },
     "2026-11-28": {
-      "completed": 12,
+      "completed": 13,
       "target": 15
     }
   },
@@ -5679,14 +5636,6 @@
   },
   "recent_content": [
     {
-      "creator": "дамьен беррар",
-      "visual_family": "contemporary-painting",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/NUM-100_Damien-Berrard.jpg/1280px-NUM-100_Damien-Berrard.jpg",
-      "work_key": "дамьен беррар|num-100, 2025: направление цвета",
-      "rubric": "painting",
-      "subject": "NUM-100, 2025: направление цвета"
-    },
-    {
       "creator": "william s. kimball & company",
       "visual_family": "",
       "image": "https://images.metmuseum.org/CRDImages/dp/web-large/DPB871459.jpg",
@@ -6484,6 +6433,14 @@
       "work_key": "rembrandt|p-the-night-watch",
       "rubric": "painting",
       "subject": "p-the-night-watch"
+    },
+    {
+      "creator": "teyana-taylor",
+      "visual_family": "c-teyana-taylor",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Teyana_Taylor_%287%29.jpg/960px-Teyana_Taylor_%287%29.jpg",
+      "work_key": "teyana-taylor|c-teyana-taylor",
+      "rubric": "celebrities",
+      "subject": "c-teyana-taylor"
     }
   ],
   "editorial_policy_version": "2026-11-08-four-rubrics",
