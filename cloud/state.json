@@ -327,63 +327,11 @@
     -2300000347,
     -2300000323,
     -2300000336,
-    -2300000353
+    -2300000353,
+    -2300000357
   ],
-  "last_published_at": "2026-11-29T00:47:36.233284+00:00",
-  "pending": {
-    "object_id": -2300000357,
-    "attempted_at": "2026-11-29T00:47:38.537612+00:00",
-    "post": {
-      "provider": "modern-editorial",
-      "kind": "article",
-      "object_id": -2300000357,
-      "rubric": "fashion",
-      "topic": "Brunello Cucinelli: показ в формате презентации",
-      "caption": "👗 Современная мода\nBrunello Cucinelli: показ в формате презентации\n\n19 июня 2026 года Brunello Cucinelli представил в Милане мужскую коллекцию весна–лето 2027. В официальной программе это была презентация на Виале Монтелло, 16. На таких мероприятиях зритель может задержаться у одного образа и рассмотреть пропорции или сочетание слоёв. На снимке — презентация в Милане.\n\nИсточник: Camera Nazionale della Moda Italiana\nФото: Provo rossi · CC BY 4.0",
-      "caption_entities": [
-        {
-          "type": "text_link",
-          "offset": 426,
-          "length": 11,
-          "url": "https://commons.wikimedia.org/wiki/File:Brunello_Cucinelli_Men%E2%80%99s_SS_2027_at_Milan_Fashion_Week.png"
-        },
-        {
-          "type": "text_link",
-          "offset": 440,
-          "length": 9,
-          "url": "https://creativecommons.org/licenses/by/4.0/"
-        }
-      ],
-      "images": [
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Brunello_Cucinelli_Men%E2%80%99s_SS_2027_at_Milan_Fashion_Week.png/960px-Brunello_Cucinelli_Men%E2%80%99s_SS_2027_at_Milan_Fashion_Week.png"
-      ],
-      "licensed_images": [
-        {
-          "title": "Brunello_Cucinelli_Men%E2%80%99s_SS_2027_at_Milan_Fashion_Week.png",
-          "artist": "Provo rossi",
-          "license": "CC BY 4.0",
-          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Brunello_Cucinelli_Men%E2%80%99s_SS_2027_at_Milan_Fashion_Week.png/960px-Brunello_Cucinelli_Men%E2%80%99s_SS_2027_at_Milan_Fashion_Week.png",
-          "source_url": "https://commons.wikimedia.org/wiki/File:Brunello_Cucinelli_Men%E2%80%99s_SS_2027_at_Milan_Fashion_Week.png",
-          "license_url": "https://creativecommons.org/licenses/by/4.0/",
-          "width": 960,
-          "height": 480
-        }
-      ],
-      "source_url": "https://www.cameramoda.it/en/milano-moda-uomo/calendar/#",
-      "source_name": "Camera Nazionale della Moda Italiana",
-      "modern_year": 2027,
-      "editorial_reviewed": true,
-      "source_verified_at": "2026-11-28T12:00:00+00:00",
-      "photo_verified_at": "2026-11-28T12:00:00+00:00",
-      "creator": "brunello-cucinelli",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Brunello_Cucinelli_Men%E2%80%99s_SS_2027_at_Milan_Fashion_Week.png/960px-Brunello_Cucinelli_Men%E2%80%99s_SS_2027_at_Milan_Fashion_Week.png",
-      "work_key": "brunello-cucinelli|f-brunello-cucinelli-ss27",
-      "subject": "f-brunello-cucinelli-ss27",
-      "visual_family": "f-brunello-cucinelli-ss27"
-    },
-    "batch_date": "2026-11-28",
-    "sha256": "afa8a26ad8d7cc6370002a82bf38c640e36cd00148b00c12b52ac206e6c7588c"
-  },
+  "last_published_at": "2026-11-29T00:47:40.380312+00:00",
+  "pending": null,
   "publications": [
     {
       "object_id": 436528,
@@ -3782,9 +3730,20 @@
       "rubric": "celebrities",
       "subject": "c-jessie-buckley",
       "batch_date": "2026-11-28"
+    },
+    {
+      "object_id": -2300000357,
+      "message_ids": [
+        522
+      ],
+      "source_url": "https://www.cameramoda.it/en/milano-moda-uomo/calendar/#",
+      "published_at": "2026-11-29T00:47:40.380312+00:00",
+      "rubric": "fashion",
+      "subject": "f-brunello-cucinelli-ss27",
+      "batch_date": "2026-11-28"
     }
   ],
-  "next_rubric_index": 0,
+  "next_rubric_index": 1,
   "daily_batches": {
     "2026-11-02": {
       "completed": 15,
@@ -3823,7 +3782,7 @@
       "target": 15
     },
     "2026-11-28": {
-      "completed": 1,
+      "completed": 2,
       "target": 15
     }
   },
@@ -5545,14 +5504,6 @@
   },
   "recent_content": [
     {
-      "creator": "chanel",
-      "visual_family": "contemporary-fashion",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Marina_Ruy_Barbosa_no_desfile_da_Chanel_na_Semana_de_Moda_de_Paris_2.jpg/1280px-Marina_Ruy_Barbosa_no_desfile_da_Chanel_na_Semana_de_Moda_de_Paris_2.jpg",
-      "work_key": "chanel|простая форма, выразительная деталь",
-      "rubric": "fashion",
-      "subject": "Простая форма, выразительная деталь"
-    },
-    {
       "creator": "jean nouvel",
       "visual_family": "contemporary-architecture",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/View_of_the_National_Museum_of_Qatar_in_2021.jpg/1280px-View_of_the_National_Museum_of_Qatar_in_2021.jpg",
@@ -6355,6 +6306,14 @@
       "work_key": "jessie-buckley|c-jessie-buckley",
       "rubric": "celebrities",
       "subject": "c-jessie-buckley"
+    },
+    {
+      "creator": "brunello-cucinelli",
+      "visual_family": "f-brunello-cucinelli-ss27",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Brunello_Cucinelli_Men%E2%80%99s_SS_2027_at_Milan_Fashion_Week.png/960px-Brunello_Cucinelli_Men%E2%80%99s_SS_2027_at_Milan_Fashion_Week.png",
+      "work_key": "brunello-cucinelli|f-brunello-cucinelli-ss27",
+      "rubric": "fashion",
+      "subject": "f-brunello-cucinelli-ss27"
     }
   ],
   "editorial_policy_version": "2026-11-08-four-rubrics",
