@@ -328,63 +328,11 @@
     -2300000323,
     -2300000336,
     -2300000353,
-    -2300000357
+    -2300000357,
+    -2300000349
   ],
-  "last_published_at": "2026-11-29T00:47:40.380312+00:00",
-  "pending": {
-    "object_id": -2300000349,
-    "attempted_at": "2026-11-29T00:47:42.669677+00:00",
-    "post": {
-      "provider": "modern-editorial",
-      "kind": "article",
-      "object_id": -2300000349,
-      "rubric": "architecture",
-      "topic": "The Shard: восемь граней",
-      "caption": "🏛 Современная архитектура\nThe Shard: восемь граней\n\nУ лондонского небоскрёба The Shard восемь отдельных наклонных граней. В щелях между ними архитекторы разместили створки, через которые можно проветривать зимние сады. Присмотритесь к верхушке. Грани сходятся к небу под разными углами, поэтому башня выглядит легче, чем можно ожидать от здания такого масштаба.\n\nИсточник: Renzo Piano Building Workshop\nФото: Michel Denancé · CC BY 3.0",
-      "caption_entities": [
-        {
-          "type": "text_link",
-          "offset": 410,
-          "length": 14,
-          "url": "https://commons.wikimedia.org/wiki/File:RPBW_SHARD_0612_11.jpg"
-        },
-        {
-          "type": "text_link",
-          "offset": 427,
-          "length": 9,
-          "url": "https://creativecommons.org/licenses/by/3.0/"
-        }
-      ],
-      "images": [
-        "https://upload.wikimedia.org/wikipedia/commons/5/5f/RPBW_SHARD_0612_11.jpg"
-      ],
-      "licensed_images": [
-        {
-          "title": "RPBW_SHARD_0612_11.jpg",
-          "artist": "Michel Denancé",
-          "license": "CC BY 3.0",
-          "image": "https://upload.wikimedia.org/wikipedia/commons/5/5f/RPBW_SHARD_0612_11.jpg",
-          "source_url": "https://commons.wikimedia.org/wiki/File:RPBW_SHARD_0612_11.jpg",
-          "license_url": "https://creativecommons.org/licenses/by/3.0/",
-          "width": 567,
-          "height": 850
-        }
-      ],
-      "source_url": "https://www.rpbw.com/project/the-shard-london-bridge-tower",
-      "source_name": "Renzo Piano Building Workshop",
-      "modern_year": 2012,
-      "editorial_reviewed": true,
-      "source_verified_at": "2026-11-28T12:00:00+00:00",
-      "photo_verified_at": "2026-11-28T12:00:00+00:00",
-      "creator": "rpbw",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5f/RPBW_SHARD_0612_11.jpg",
-      "work_key": "rpbw|a-the-shard",
-      "subject": "a-the-shard",
-      "visual_family": "a-the-shard"
-    },
-    "batch_date": "2026-11-28",
-    "sha256": "b99182a4b7289a4883ecdb00209df07fd06582bcf29bfa4524d0d87ab67526b4"
-  },
+  "last_published_at": "2026-11-29T00:47:44.651887+00:00",
+  "pending": null,
   "publications": [
     {
       "object_id": 436528,
@@ -3794,9 +3742,20 @@
       "rubric": "fashion",
       "subject": "f-brunello-cucinelli-ss27",
       "batch_date": "2026-11-28"
+    },
+    {
+      "object_id": -2300000349,
+      "message_ids": [
+        523
+      ],
+      "source_url": "https://www.rpbw.com/project/the-shard-london-bridge-tower",
+      "published_at": "2026-11-29T00:47:44.651887+00:00",
+      "rubric": "architecture",
+      "subject": "a-the-shard",
+      "batch_date": "2026-11-28"
     }
   ],
-  "next_rubric_index": 1,
+  "next_rubric_index": 2,
   "daily_batches": {
     "2026-11-02": {
       "completed": 15,
@@ -3835,7 +3794,7 @@
       "target": 15
     },
     "2026-11-28": {
-      "completed": 2,
+      "completed": 3,
       "target": 15
     }
   },
@@ -5557,14 +5516,6 @@
   },
   "recent_content": [
     {
-      "creator": "jean nouvel",
-      "visual_family": "contemporary-architecture",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/View_of_the_National_Museum_of_Qatar_in_2021.jpg/1280px-View_of_the_National_Museum_of_Qatar_in_2021.jpg",
-      "work_key": "jean nouvel|музей по образу розы пустыни",
-      "rubric": "architecture",
-      "subject": "Музей по образу розы пустыни"
-    },
-    {
       "creator": "anonymous, 19th century",
       "visual_family": "",
       "image": "https://images.metmuseum.org/CRDImages/dp/web-large/DP805107.jpg",
@@ -6367,6 +6318,14 @@
       "work_key": "brunello-cucinelli|f-brunello-cucinelli-ss27",
       "rubric": "fashion",
       "subject": "f-brunello-cucinelli-ss27"
+    },
+    {
+      "creator": "rpbw",
+      "visual_family": "a-the-shard",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5f/RPBW_SHARD_0612_11.jpg",
+      "work_key": "rpbw|a-the-shard",
+      "rubric": "architecture",
+      "subject": "a-the-shard"
     }
   ],
   "editorial_policy_version": "2026-11-08-four-rubrics",
