@@ -331,63 +331,11 @@
     -2300000357,
     -2300000349,
     -2300000361,
-    -2300000354
+    -2300000354,
+    -2300000358
   ],
-  "last_published_at": "2026-11-29T00:47:53.329132+00:00",
-  "pending": {
-    "object_id": -2300000358,
-    "attempted_at": "2026-11-29T00:47:55.599260+00:00",
-    "post": {
-      "provider": "modern-editorial",
-      "kind": "article",
-      "object_id": -2300000358,
-      "rubric": "fashion",
-      "topic": "Louis Vuitton: узор со светоотражающей нитью",
-      "caption": "👗 Современная мода\nLouis Vuitton: узор со светоотражающей нитью\n\nДля мужской коллекции Louis Vuitton осень–зима 2026/27 Фаррелл Уильямс использовал светоотражающие нити в знакомых узорах: клетке, „ёлочке“ и „гусиной лапке“. Узор меняется, когда на него падает свет. Коллекцию представили в январе 2026 года в парижском саду Акклиматасьон. На кадре с показа — BamBam.\n\nИсточник: LVMH\nФото: Marie Claire Korea · CC BY 4.0",
-      "caption_entities": [
-        {
-          "type": "text_link",
-          "offset": 390,
-          "length": 18,
-          "url": "https://commons.wikimedia.org/wiki/File:BamBam_Louis_Vuitton_FW_2026_collection_runway_01.png"
-        },
-        {
-          "type": "text_link",
-          "offset": 411,
-          "length": 9,
-          "url": "https://creativecommons.org/licenses/by/4.0/"
-        }
-      ],
-      "images": [
-        "https://upload.wikimedia.org/wikipedia/commons/3/34/BamBam_Louis_Vuitton_FW_2026_collection_runway_01.png"
-      ],
-      "licensed_images": [
-        {
-          "title": "BamBam_Louis_Vuitton_FW_2026_collection_runway_01.png",
-          "artist": "Marie Claire Korea",
-          "license": "CC BY 4.0",
-          "image": "https://upload.wikimedia.org/wikipedia/commons/3/34/BamBam_Louis_Vuitton_FW_2026_collection_runway_01.png",
-          "source_url": "https://commons.wikimedia.org/wiki/File:BamBam_Louis_Vuitton_FW_2026_collection_runway_01.png",
-          "license_url": "https://creativecommons.org/licenses/by/4.0/",
-          "width": 438,
-          "height": 780
-        }
-      ],
-      "source_url": "https://www.lvmh.com/en/news-lvmh/future-dandies-at-louis-vuitton-fall-winter-2026-mens-collection",
-      "source_name": "LVMH",
-      "modern_year": 2026,
-      "editorial_reviewed": true,
-      "source_verified_at": "2026-11-28T12:00:00+00:00",
-      "photo_verified_at": "2026-11-28T12:00:00+00:00",
-      "creator": "louis-vuitton",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/3/34/BamBam_Louis_Vuitton_FW_2026_collection_runway_01.png",
-      "work_key": "louis-vuitton|f-louis-vuitton-fw26",
-      "subject": "f-louis-vuitton-fw26",
-      "visual_family": "f-louis-vuitton-fw26"
-    },
-    "batch_date": "2026-11-28",
-    "sha256": "7a21241530c3af4acdf7d698c95b07911c65d73ef2419c84058aa5fb32de3393"
-  },
+  "last_published_at": "2026-11-29T00:47:57.025247+00:00",
+  "pending": null,
   "publications": [
     {
       "object_id": 436528,
@@ -3830,9 +3778,20 @@
       "rubric": "celebrities",
       "subject": "c-amy-madigan",
       "batch_date": "2026-11-28"
+    },
+    {
+      "object_id": -2300000358,
+      "message_ids": [
+        526
+      ],
+      "source_url": "https://www.lvmh.com/en/news-lvmh/future-dandies-at-louis-vuitton-fall-winter-2026-mens-collection",
+      "published_at": "2026-11-29T00:47:57.025247+00:00",
+      "rubric": "fashion",
+      "subject": "f-louis-vuitton-fw26",
+      "batch_date": "2026-11-28"
     }
   ],
-  "next_rubric_index": 0,
+  "next_rubric_index": 1,
   "daily_batches": {
     "2026-11-02": {
       "completed": 15,
@@ -3871,7 +3830,7 @@
       "target": 15
     },
     "2026-11-28": {
-      "completed": 5,
+      "completed": 6,
       "target": 15
     }
   },
@@ -5593,14 +5552,6 @@
   },
   "recent_content": [
     {
-      "creator": "александр глухов",
-      "visual_family": "contemporary-painting",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80_%D0%93%D0%BB%D1%83%D1%85%D0%BE%D0%B2._%D0%A2%D1%80%D0%B8%D0%BF%D1%82%D0%B8%D1%85_-_%D0%B2%D0%B5%D0%BB%D0%BE%D1%81%D0%B8%D0%BF%D0%B5%D0%B4%D0%BE-%D0%B3%D1%83%D0%BB%D1%8F%D0%BA%D0%B0._2020.png/1280px-%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80_%D0%93%D0%BB%D1%83%D1%85%D0%BE%D0%B2._%D0%A2%D1%80%D0%B8%D0%BF%D1%82%D0%B8%D1%85_-_%D0%B2%D0%B5%D0%BB%D0%BE%D1%81%D0%B8%D0%BF%D0%B5%D0%B4%D0%BE-%D0%B3%D1%83%D0%BB%D1%8F%D0%BA%D0%B0._2020.png",
-      "work_key": "александр глухов|«велосипедо-гуляка», 2020",
-      "rubric": "painting",
-      "subject": "«Велосипедо-гуляка», 2020"
-    },
-    {
       "creator": "dante gabriel rossetti",
       "visual_family": "",
       "image": "https://images.metmuseum.org/CRDImages/dp/web-large/DP835736.jpg",
@@ -6402,6 +6353,14 @@
       "work_key": "amy-madigan|c-amy-madigan",
       "rubric": "celebrities",
       "subject": "c-amy-madigan"
+    },
+    {
+      "creator": "louis-vuitton",
+      "visual_family": "f-louis-vuitton-fw26",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/34/BamBam_Louis_Vuitton_FW_2026_collection_runway_01.png",
+      "work_key": "louis-vuitton|f-louis-vuitton-fw26",
+      "rubric": "fashion",
+      "subject": "f-louis-vuitton-fw26"
     }
   ],
   "editorial_policy_version": "2026-11-08-four-rubrics",
