@@ -333,7 +333,62 @@
     -2300000361
   ],
   "last_published_at": "2026-11-29T00:47:48.903815+00:00",
-  "pending": null,
+  "pending": {
+    "object_id": -2300000354,
+    "attempted_at": "2026-11-29T00:47:51.168152+00:00",
+    "post": {
+      "provider": "modern-editorial",
+      "kind": "article",
+      "object_id": -2300000354,
+      "rubric": "celebrities",
+      "topic": "Эми Мэдиган: сорок лет между номинацией и победой",
+      "caption": "✨ Модели, актрисы и знаменитости\nЭми Мэдиган: сорок лет между номинацией и победой\n\nВ 1986 году Эми Мэдиган получила номинацию на „Оскар“ за роль второго плана в фильме Twice in a Lifetime. В 2026-м она победила в той же категории за „Орудия“. Между этими церемониями сорок лет. Две записи в архиве Академии хорошо показывают, каким длинным бывает путь от первой номинации до награды.\n\nИсточник: Академия кинематографических искусств и наук\nФото: Greg2600 · CC BY-SA 2.0",
+      "caption_entities": [
+        {
+          "type": "text_link",
+          "offset": 447,
+          "length": 8,
+          "url": "https://commons.wikimedia.org/wiki/File:Amy_Madigan_(40389212382).jpg"
+        },
+        {
+          "type": "text_link",
+          "offset": 458,
+          "length": 12,
+          "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+        }
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/d/da/Amy_Madigan_%2840389212382%29.jpg"
+      ],
+      "licensed_images": [
+        {
+          "title": "Amy_Madigan_(40389212382).jpg",
+          "artist": "Greg2600",
+          "license": "CC BY-SA 2.0",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/d/da/Amy_Madigan_%2840389212382%29.jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Amy_Madigan_(40389212382).jpg",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "image_role": "portrait",
+          "width": 1366,
+          "height": 1770
+        }
+      ],
+      "source_url": "https://www.oscars.org/oscars/ceremonies/2026",
+      "source_name": "Академия кинематографических искусств и наук",
+      "modern_year": 2026,
+      "editorial_reviewed": true,
+      "source_verified_at": "2026-11-28T12:00:00+00:00",
+      "photo_verified_at": "2026-11-28T12:00:00+00:00",
+      "creator": "amy-madigan",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/da/Amy_Madigan_%2840389212382%29.jpg",
+      "work_key": "amy-madigan|c-amy-madigan",
+      "subject": "c-amy-madigan",
+      "visual_family": "c-amy-madigan",
+      "person_verified": true
+    },
+    "batch_date": "2026-11-28",
+    "sha256": "aa3df3a9eae71f229db693ae1590c95630661a6a7e2d721ff218f84c46fd3b2e"
+  },
   "publications": [
     {
       "object_id": 436528,
