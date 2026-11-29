@@ -335,63 +335,11 @@
     -2300000358,
     -2300000350,
     -2300000362,
-    -2300000355
+    -2300000355,
+    -2300000359
   ],
-  "last_published_at": "2026-11-29T00:48:09.066258+00:00",
-  "pending": {
-    "object_id": -2300000359,
-    "attempted_at": "2026-11-29T00:48:11.367643+00:00",
-    "post": {
-      "provider": "modern-editorial",
-      "kind": "article",
-      "object_id": -2300000359,
-      "rubric": "fashion",
-      "topic": "Хайди Клум: драпировка как у статуи",
-      "caption": "👗 Современная мода\nХайди Клум: драпировка как у статуи\n\nНа балу Met Gala 4 мая 2026 года складки в образе Хайди Клум выглядели так, словно их высекли из камня. Институт костюма Метрополитен-музея связал этот образ с античной драпировкой. За эффект отвечал гримёр Майк Марино, который использовал мягкий вспененный латекс. Снимок с бала показывает, как материал превращает пластичную форму в подобие скульптуры.\n\nИсточник: Метрополитен-музей\nФото: SWinxy, кадрирование Wracking · CC BY 4.0",
-      "caption_entities": [
-        {
-          "type": "text_link",
-          "offset": 448,
-          "length": 29,
-          "url": "https://commons.wikimedia.org/wiki/File:Guests_at_the_2026_Met_Gala_073_(Heidi_Klum).jpg"
-        },
-        {
-          "type": "text_link",
-          "offset": 480,
-          "length": 9,
-          "url": "https://creativecommons.org/licenses/by/4.0/"
-        }
-      ],
-      "images": [
-        "https://upload.wikimedia.org/wikipedia/commons/3/30/Guests_at_the_2026_Met_Gala_073_%28Heidi_Klum%29.jpg"
-      ],
-      "licensed_images": [
-        {
-          "title": "Guests_at_the_2026_Met_Gala_073_(Heidi_Klum).jpg",
-          "artist": "SWinxy, кадрирование Wracking",
-          "license": "CC BY 4.0",
-          "image": "https://upload.wikimedia.org/wikipedia/commons/3/30/Guests_at_the_2026_Met_Gala_073_%28Heidi_Klum%29.jpg",
-          "source_url": "https://commons.wikimedia.org/wiki/File:Guests_at_the_2026_Met_Gala_073_(Heidi_Klum).jpg",
-          "license_url": "https://creativecommons.org/licenses/by/4.0/",
-          "width": 821,
-          "height": 841
-        }
-      ],
-      "source_url": "https://www.metmuseum.org/perspectives/costume-art-corset-drapery-body",
-      "source_name": "Метрополитен-музей",
-      "modern_year": 2026,
-      "editorial_reviewed": true,
-      "source_verified_at": "2026-11-28T12:00:00+00:00",
-      "photo_verified_at": "2026-11-28T12:00:00+00:00",
-      "creator": "mike-marino",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/3/30/Guests_at_the_2026_Met_Gala_073_%28Heidi_Klum%29.jpg",
-      "work_key": "mike-marino|f-heidi-klum-met-gala-2026",
-      "subject": "f-heidi-klum-met-gala-2026",
-      "visual_family": "f-heidi-klum-met-gala-2026"
-    },
-    "batch_date": "2026-11-28",
-    "sha256": "eac9d8c47b73f148b60a97c1a333bb2af772851eb5a5b12acd86f03cfeadcd0c"
-  },
+  "last_published_at": "2026-11-29T00:48:12.666195+00:00",
+  "pending": null,
   "publications": [
     {
       "object_id": 436528,
@@ -3878,9 +3826,20 @@
       "rubric": "celebrities",
       "subject": "c-lily-gladstone",
       "batch_date": "2026-11-28"
+    },
+    {
+      "object_id": -2300000359,
+      "message_ids": [
+        530
+      ],
+      "source_url": "https://www.metmuseum.org/perspectives/costume-art-corset-drapery-body",
+      "published_at": "2026-11-29T00:48:12.666195+00:00",
+      "rubric": "fashion",
+      "subject": "f-heidi-klum-met-gala-2026",
+      "batch_date": "2026-11-28"
     }
   ],
-  "next_rubric_index": 0,
+  "next_rubric_index": 1,
   "daily_batches": {
     "2026-11-02": {
       "completed": 15,
@@ -3919,7 +3878,7 @@
       "target": 15
     },
     "2026-11-28": {
-      "completed": 9,
+      "completed": 10,
       "target": 15
     }
   },
@@ -5641,14 +5600,6 @@
   },
   "recent_content": [
     {
-      "creator": "herzog & de meuron",
-      "visual_family": "contemporary-architecture",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/M%2B%2C_West_Kowloon_%28Hong_Kong%29.jpg/1280px-M%2B%2C_West_Kowloon_%28Hong_Kong%29.jpg",
-      "work_key": "herzog & de meuron|музей как городской экран",
-      "rubric": "architecture",
-      "subject": "Музей как городской экран"
-    },
-    {
       "creator": "stefano della bella",
       "visual_family": "",
       "image": "https://images.metmuseum.org/CRDImages/dp/web-large/DP833264.jpg",
@@ -6447,6 +6398,14 @@
       "work_key": "lily-gladstone|c-lily-gladstone",
       "rubric": "celebrities",
       "subject": "c-lily-gladstone"
+    },
+    {
+      "creator": "mike-marino",
+      "visual_family": "f-heidi-klum-met-gala-2026",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/30/Guests_at_the_2026_Met_Gala_073_%28Heidi_Klum%29.jpg",
+      "work_key": "mike-marino|f-heidi-klum-met-gala-2026",
+      "rubric": "fashion",
+      "subject": "f-heidi-klum-met-gala-2026"
     }
   ],
   "editorial_policy_version": "2026-11-08-four-rubrics",
