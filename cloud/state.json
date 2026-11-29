@@ -340,63 +340,11 @@
     -2300000351,
     -2300000363,
     -2300000356,
-    -2300000360
+    -2300000360,
+    -2300000352
   ],
-  "last_published_at": "2026-11-29T00:48:29.793399+00:00",
-  "pending": {
-    "object_id": -2300000352,
-    "attempted_at": "2026-11-29T00:48:32.087300+00:00",
-    "post": {
-      "provider": "modern-editorial",
-      "kind": "article",
-      "object_id": -2300000352,
-      "rubric": "architecture",
-      "topic": "Рельсы в библиотеке LocHal",
-      "caption": "🏛 Современная архитектура\nРельсы в библиотеке LocHal\n\nКрупные окна LocHal в Тилбурге выдают прошлое здания. Здесь обслуживали локомотивы, а теперь в зале работает публичная библиотека. В бетоне сохранили старые рельсы. Сегодня по ним можно передвигать три больших стола на колёсах. Из двух столов собирают сцену, а широкая лестница превращается в трибуну.\n\nИсточник: Mecanoo\nФото: G.Lanting · CC BY 4.0",
-      "caption_entities": [
-        {
-          "type": "text_link",
-          "offset": 382,
-          "length": 9,
-          "url": "https://commons.wikimedia.org/wiki/File:LocHal_Tilburg_P1360300.jpg"
-        },
-        {
-          "type": "text_link",
-          "offset": 394,
-          "length": 9,
-          "url": "https://creativecommons.org/licenses/by/4.0/"
-        }
-      ],
-      "images": [
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/LocHal_Tilburg_P1360300.jpg/1280px-LocHal_Tilburg_P1360300.jpg"
-      ],
-      "licensed_images": [
-        {
-          "title": "LocHal_Tilburg_P1360300.jpg",
-          "artist": "G.Lanting",
-          "license": "CC BY 4.0",
-          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/LocHal_Tilburg_P1360300.jpg/1280px-LocHal_Tilburg_P1360300.jpg",
-          "source_url": "https://commons.wikimedia.org/wiki/File:LocHal_Tilburg_P1360300.jpg",
-          "license_url": "https://creativecommons.org/licenses/by/4.0/",
-          "width": 1280,
-          "height": 855
-        }
-      ],
-      "source_url": "https://www.mecanoo.nl/Projects/project/221/LocHal-Library",
-      "source_name": "Mecanoo",
-      "modern_year": 2018,
-      "editorial_reviewed": true,
-      "source_verified_at": "2026-11-28T12:00:00+00:00",
-      "photo_verified_at": "2026-11-28T12:00:00+00:00",
-      "creator": "mecanoo",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/LocHal_Tilburg_P1360300.jpg/1280px-LocHal_Tilburg_P1360300.jpg",
-      "work_key": "mecanoo|a-lochal",
-      "subject": "a-lochal",
-      "visual_family": "a-lochal"
-    },
-    "batch_date": "2026-11-28",
-    "sha256": "836cced6caf5de0fbee3b2f2463813b6f8b6644615736a51903a67fa7f9316a8"
-  },
+  "last_published_at": "2026-11-29T00:48:34.250191+00:00",
+  "pending": null,
   "publications": [
     {
       "object_id": 436528,
@@ -3938,9 +3886,20 @@
       "rubric": "fashion",
       "subject": "f-celine-winter-2026",
       "batch_date": "2026-11-28"
+    },
+    {
+      "object_id": -2300000352,
+      "message_ids": [
+        535
+      ],
+      "source_url": "https://www.mecanoo.nl/Projects/project/221/LocHal-Library",
+      "published_at": "2026-11-29T00:48:34.250191+00:00",
+      "rubric": "architecture",
+      "subject": "a-lochal",
+      "batch_date": "2026-11-28"
     }
   ],
-  "next_rubric_index": 1,
+  "next_rubric_index": 2,
   "daily_batches": {
     "2026-11-02": {
       "completed": 15,
@@ -3979,7 +3938,7 @@
       "target": 15
     },
     "2026-11-28": {
-      "completed": 14,
+      "completed": 15,
       "target": 15
     }
   },
@@ -5701,14 +5660,6 @@
   },
   "recent_content": [
     {
-      "creator": "stella mccartney",
-      "visual_family": "contemporary-fashion",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Marina_Ruy_Barbosa_no_desfile_da_Chlo%C3%A9_na_Semana_de_Moda_de_Paris.jpg",
-      "work_key": "stella mccartney|контраст плотного и лёгкого",
-      "rubric": "fashion",
-      "subject": "Контраст плотного и лёгкого"
-    },
-    {
       "creator": "henning larsen",
       "visual_family": "contemporary-architecture",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Harpa_20.jpg/1280px-Harpa_20.jpg",
@@ -6504,6 +6455,14 @@
       "work_key": "celine|f-celine-winter-2026",
       "rubric": "fashion",
       "subject": "f-celine-winter-2026"
+    },
+    {
+      "creator": "mecanoo",
+      "visual_family": "a-lochal",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/LocHal_Tilburg_P1360300.jpg/1280px-LocHal_Tilburg_P1360300.jpg",
+      "work_key": "mecanoo|a-lochal",
+      "rubric": "architecture",
+      "subject": "a-lochal"
     }
   ],
   "editorial_policy_version": "2026-11-08-four-rubrics",
