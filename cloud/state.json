@@ -334,7 +334,60 @@
     -2300000354
   ],
   "last_published_at": "2026-11-29T00:47:53.329132+00:00",
-  "pending": null,
+  "pending": {
+    "object_id": -2300000358,
+    "attempted_at": "2026-11-29T00:47:55.599260+00:00",
+    "post": {
+      "provider": "modern-editorial",
+      "kind": "article",
+      "object_id": -2300000358,
+      "rubric": "fashion",
+      "topic": "Louis Vuitton: узор со светоотражающей нитью",
+      "caption": "👗 Современная мода\nLouis Vuitton: узор со светоотражающей нитью\n\nДля мужской коллекции Louis Vuitton осень–зима 2026/27 Фаррелл Уильямс использовал светоотражающие нити в знакомых узорах: клетке, „ёлочке“ и „гусиной лапке“. Узор меняется, когда на него падает свет. Коллекцию представили в январе 2026 года в парижском саду Акклиматасьон. На кадре с показа — BamBam.\n\nИсточник: LVMH\nФото: Marie Claire Korea · CC BY 4.0",
+      "caption_entities": [
+        {
+          "type": "text_link",
+          "offset": 390,
+          "length": 18,
+          "url": "https://commons.wikimedia.org/wiki/File:BamBam_Louis_Vuitton_FW_2026_collection_runway_01.png"
+        },
+        {
+          "type": "text_link",
+          "offset": 411,
+          "length": 9,
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/3/34/BamBam_Louis_Vuitton_FW_2026_collection_runway_01.png"
+      ],
+      "licensed_images": [
+        {
+          "title": "BamBam_Louis_Vuitton_FW_2026_collection_runway_01.png",
+          "artist": "Marie Claire Korea",
+          "license": "CC BY 4.0",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/3/34/BamBam_Louis_Vuitton_FW_2026_collection_runway_01.png",
+          "source_url": "https://commons.wikimedia.org/wiki/File:BamBam_Louis_Vuitton_FW_2026_collection_runway_01.png",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "width": 438,
+          "height": 780
+        }
+      ],
+      "source_url": "https://www.lvmh.com/en/news-lvmh/future-dandies-at-louis-vuitton-fall-winter-2026-mens-collection",
+      "source_name": "LVMH",
+      "modern_year": 2026,
+      "editorial_reviewed": true,
+      "source_verified_at": "2026-11-28T12:00:00+00:00",
+      "photo_verified_at": "2026-11-28T12:00:00+00:00",
+      "creator": "louis-vuitton",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/34/BamBam_Louis_Vuitton_FW_2026_collection_runway_01.png",
+      "work_key": "louis-vuitton|f-louis-vuitton-fw26",
+      "subject": "f-louis-vuitton-fw26",
+      "visual_family": "f-louis-vuitton-fw26"
+    },
+    "batch_date": "2026-11-28",
+    "sha256": "7a21241530c3af4acdf7d698c95b07911c65d73ef2419c84058aa5fb32de3393"
+  },
   "publications": [
     {
       "object_id": 436528,
