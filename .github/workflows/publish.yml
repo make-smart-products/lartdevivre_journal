@@ -1,8 +1,8 @@
-name: Publish 15 journal posts daily
+name: Publish 20 journal posts daily
 
 on:
   schedule:
-    # 19:30 UTC = 22:30 Moscow; one block of 15 editorial posts.
+    # 19:30 UTC = 22:30 Moscow; one block of 20 editorial posts.
     - cron: '30 19 * * *'
     # Recovery attempts after the daily slot; the Moscow-date counter prevents duplicates.
     - cron: '10 20-23,0-3 * * *'
